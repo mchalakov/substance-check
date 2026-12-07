@@ -1,22 +1,24 @@
 # Substance Check
 
-Open-source Agent Skill for investigating unexpected positive roadside drug screens after ordinary lawful exposure to medicines, foods, drinks, supplements and personal-care products. Initial focus: Bulgaria and Dräger DrugTest 5000.
+An open-source Agent Skill for investigating unexpected positive roadside drug screens following the lawful use of medicines, foods, drinks, supplements and personal-care products. Initial focus: Bulgaria and Dräger DrugTest 5000.
 
-## Защо съществува този проект?
+## Why this skill exists
 
-В България полевите наркотестове са скринингови, а не окончателни лабораторни анализи. Въпреки това положителен резултат може да доведе до сериозни последици за водача, преди да е получено лабораторно потвърждение. Авторефератът на ВМА от 2024 г. (Силвия Стойкова, изследвания 2012–2021 г.) документира разминавания между полеви и лабораторни резултати. Омбудсманът също поставя проблема с фалшиво положителните тестове и забавените лабораторни изследвания.
+In Bulgaria, roadside drug tests are preliminary screening tools, not definitive laboratory analyses. Nevertheless, a positive screening result can have serious consequences for drivers before laboratory confirmation is available.
 
-Substance Check е създаден, за да направи информацията за възможните взаимодействия достъпна и проверима. Неофициален сигнал не се игнорира; липсата на доказателства не е доказателство за липса на риск. Съмненията не се представят като установени факти.
+A 2024 dissertation abstract by Silvia Stoykova at the Military Medical Academy (VMA), covering investigations conducted between 2012 and 2021, documents discrepancies between roadside screening and laboratory results. Bulgaria's Ombudsman has also raised concerns about false-positive results and delays in laboratory testing.
 
-## Цел и ограничения на проекта
+Substance Check was created to make information about potential test interference accessible and verifiable. Unofficial reports are considered alongside other evidence, with their limitations clearly identified. An absence of evidence of risk does not establish an absence of risk, and unconfirmed suspicions are not presented as established facts.
 
-- Проектът изследва фалшиво положителните резултати при законна употреба на лекарства и обичайни хранителни продукти.
-- Не предоставя методи за заобикаляне или манипулиране на наркотестове.
-- Не гарантира отрицателен резултат.
-- Не замества медицинска или юридическа консултация.
-- Не налага предварително определено заключение на агента.
+## Purpose and limitations
 
-## Install / използване
+- The skill investigates false-positive results associated with the lawful use of medicines and consumption of ordinary foods and beverages.
+- It does not provide methods for evading or manipulating drug tests.
+- It does not guarantee a negative test result.
+- It does not replace medical or legal advice.
+- It does not impose a predetermined conclusion on the agent.
+
+## Installation and usage
 
 ```sh
 npx skills add mchalakov/substance-check --skill substance-check
@@ -24,7 +26,7 @@ npx skills add mchalakov/substance-check --skill substance-check
 
 Alternatively, ask a web-enabled agent to read the skill and all relevant references from this repository. No dedicated server or API key is required by the skill itself; agent availability and web access depend on the host.
 
-Examples: „Провери Вируксан Форте“, „Има ли сигнали за Red Bull, соев сос или маково семе?“.
+Examples: "Check Viruxan Forte" or "Is there any evidence or reported concern involving Red Bull, soy sauce or poppy seeds?"
 
 ## Sources and data
 
@@ -34,10 +36,10 @@ Examples: „Провери Вируксан Форте“, „Има ли си�
 - [Signal register](skills/substance-check/references/signal-register.md)
 - [Regression cases](skills/substance-check/references/regression-cases.md)
 
-The four tables from [Фармакознание.бг](https://pharmacoznanie.bg/false_positive_drug_test/) and the separate Framar medication list are secondary evidence, not an official safety list. Data are reorganized by ingredient, with source and matrix limitations. Always verify the exact formulation and original evidence. The source images are linked rather than redistributed.
+The four tables from [Pharmacoznanie.bg](https://pharmacoznanie.bg/false_positive_drug_test/) and the separate Framar medication list are secondary evidence, not an official safety list. The structured evidence is organized by ingredient, with source and sample-matrix limitations. Verify the exact formulation and original evidence. Source images are linked rather than redistributed.
 
-## Limitations
+## Additional limitations
 
-Informational research only; not medical or legal advice, a guarantee of a negative test, a driving clearance or a way to evade screening. Do not stop or change prescribed treatment based on this project. A specific laboratory confirmation is needed to interpret disputed screening results. The project is not independently expert-reviewed. No personal data should be submitted.
+This skill is for informational research only and does not provide clearance to drive. Do not stop or change prescribed treatment based on its findings. Appropriate confirmatory laboratory testing is necessary to interpret disputed screening results. The skill has not undergone independent expert review. No personal data should be submitted.
 
 Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md). Third-party source materials retain their own rights.
