@@ -6,14 +6,14 @@ import shutil
 import stat
 import subprocess
 import tempfile
-import time
 import zipfile
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "mchalakov/substance-check"
-API = f"https://api.github.com/repos/{REPO}/releases/latest"
-RELEASES = f"https://github.com/{REPO}/releases/download"
+LATEST = f"https://github.com/{REPO}/releases/latest/download"
+ZIP_URL = f"{LATEST}/substance-check.zip"
+CHECKSUM_URL = f"{LATEST}/SHA256SUMS.txt"
 SHA = re.compile(r"[0-9a-f]{40}")
 MAX_BYTES = 10 * 1024 * 1024
 REQUIRED = {
@@ -45,31 +45,13 @@ def fetch(url):
     ).stdout
 
 
-def release_identity(data):
-    sha = data.get("target_commitish")
-    tag = data.get("tag_name")
-    if (not isinstance(sha, str) or not SHA.fullmatch(sha)
-            or tag != "skill-" + sha[:12] or data.get("draft") or data.get("prerelease")):
-        raise ValueError("Invalid public release identity")
-    assets = {a.get("name"): a for a in data.get("assets", []) if isinstance(a, dict)}
-    for name in ("substance-check.zip", "SHA256SUMS.txt"):
-        if name not in assets:
-            raise ValueError("Required release asset missing")
-        if assets[name].get("browser_download_url") != f"{RELEASES}/{tag}/{name}":
-            raise ValueError("Unexpected release asset URL")
-    size = assets["substance-check.zip"].get("size")
-    if not isinstance(size, int) or not 0 < size <= MAX_BYTES:
-        raise ValueError("Invalid ZIP size")
-    return sha, tag, size
-
-
 def verify_checksum(data, manifest):
     hashes = re.findall(r"^([0-9a-fA-F]{64})[ \t]+\*?substance-check\.zip$", manifest, re.M)
     if len(hashes) != 1 or hashlib.sha256(data).hexdigest() != hashes[0].lower():
         raise ValueError("ZIP checksum mismatch")
 
 
-def extract_reference_files(archive, dest, expected):
+def extract_reference_files(archive, dest):
     # Never extract SKILL.md, scripts or any other executable content.
     # Reject unsafe members, duplicates, links and oversized archives.
     with zipfile.ZipFile(archive) as z:
@@ -106,35 +88,37 @@ def extract_reference_files(archive, dest, expected):
         if not selected["GUIDELINES.md"].rstrip().endswith(
                 "<!-- END SUBSTANCE CHECK GUIDELINES -->"):
             raise ValueError("Guidelines incomplete")
-        if not re.search(r"^Commit: " + re.escape(expected) + r"$",
-                         selected["references/snapshot-revision.md"], re.M):
-            raise ValueError("Snapshot revision mismatch")
+        revisions = re.findall(r"^Commit: ([0-9a-f]{40})$",
+                               selected["references/snapshot-revision.md"], re.M)
+        if len(revisions) != 1:
+            raise ValueError("Snapshot revision missing or invalid")
         for rel, content in selected.items():
             output = dest / rel
             output.parent.mkdir(parents=True, exist_ok=True)
             output.write_text(content, encoding="utf-8")
+        return revisions[0]
 
 
 def refresh(root=ROOT, fetcher=fetch):
     local = revision(root)
     work = None
     try:
-        metadata = json.loads(fetcher(f"{API}?refresh={time.time_ns()}"))
-        sha, tag, size = release_identity(metadata)
-        if sha == local:
-            return {"status": "CURRENT SNAPSHOT", "revision": local, "root": str(root)}
-        manifest = fetcher(f"{RELEASES}/{tag}/SHA256SUMS.txt").decode("utf-8")
-        data = fetcher(f"{RELEASES}/{tag}/substance-check.zip")
-        if len(data) != size:
-            raise ValueError("ZIP size mismatch")
+        # Download only the two public release assets. No GitHub API calls.
+        data = fetcher(ZIP_URL)
+        if not 0 < len(data) <= MAX_BYTES:
+            raise ValueError("Invalid ZIP size")
+        manifest = fetcher(CHECKSUM_URL).decode("utf-8")
         verify_checksum(data, manifest)
         work = Path(tempfile.mkdtemp(prefix="substance-check-"))
         archive = work / "snapshot.zip"
         archive.write_bytes(data)
         dest = work / "snapshot"
         dest.mkdir()
-        extract_reference_files(archive, dest, sha)
+        sha = extract_reference_files(archive, dest)
         archive.unlink()
+        if sha == local:
+            shutil.rmtree(work)
+            return {"status": "CURRENT SNAPSHOT", "revision": local, "root": str(root)}
         return {"status": "LIVE", "revision": sha, "root": str(dest)}
     except (OSError, ValueError, UnicodeError, TypeError, KeyError, AttributeError,
             subprocess.SubprocessError, zipfile.BadZipFile, RuntimeError) as exc:
@@ -150,11 +134,9 @@ def refresh(root=ROOT, fetcher=fetch):
             reason = "Required local tool or file unavailable"
         elif isinstance(exc, ValueError) and type(exc) is ValueError:
             reason = str(exc) if str(exc) in {
-                "Invalid public release identity", "Required release asset missing",
-                "Unexpected release asset URL", "Invalid ZIP size",
-                "ZIP checksum mismatch", "ZIP size mismatch", "Archive exceeds limits",
+                "Invalid ZIP size", "ZIP checksum mismatch", "Archive exceeds limits",
                 "Unsafe ZIP member", "Duplicate reference path", "Required snapshot files missing",
-                "Guidelines incomplete", "Snapshot revision mismatch",
+                "Guidelines incomplete", "Snapshot revision missing or invalid",
             } else reason
         return {"status": "OFFLINE SNAPSHOT", "revision": local or "unknown",
                 "root": str(root), "reason": reason}

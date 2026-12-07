@@ -22,15 +22,18 @@ python3 scripts/refresh_snapshot.py
 Run it from the installed skill folder, or use its actual absolute path.
 This is the preferred method in Claude, including Haiku.
 Run ONLY the locally installed helper, never a downloaded script.
-The helper uses ordinary HTTPS curl for a public release check and ZIP download.
+The helper uses ordinary HTTPS curl to download two public release assets:
+https://github.com/mchalakov/substance-check/releases/latest/download/substance-check.zip
+https://github.com/mchalakov/substance-check/releases/latest/download/SHA256SUMS.txt
+It does not call api.github.com, use WebFetch summaries, or attempt denied API access.
 It needs no GitHub connector, gh, login, MCP server or token.
 It does not send the product name or any user data.
 
 Read the helper's JSON result: status, revision, root and reason (if any).
 Use GUIDELINES.md and references/ from the returned root, not from another revision.
-The helper checks the latest published release with a fresh query.
-It uses the bundled snapshot when current; otherwise it verifies the ZIP checksum
-and revision and extracts only text reference files to a fresh temporary directory.
+The helper verifies the complete ZIP against its published SHA-256 manifest and reads its revision.
+It uses the bundled snapshot when current; otherwise it extracts only text reference files
+to a fresh temporary directory. If assets disagree during publication, it falls back locally.
 It never installs or overwrites the skill or executes downloaded content.
 
 If the helper cannot run because a capability is unavailable or denied, do not bypass it.
@@ -40,17 +43,9 @@ Do not separately try WebFetch when the helper has returned a valid result.
 ## STEP 2 — Hosts without a usable local helper
 
 Read local references/snapshot-revision.md and GUIDELINES.md.
-When ordinary public URL fetch is permitted, Claude should use WebFetch on:
-
-https://api.github.com/repos/mchalakov/substance-check/releases/latest
-
-Request tag_name and target_commitish exactly as returned.
-The latter must be a full 40-character SHA and the tag must equal skill- plus its first 12 characters.
-If supported, add a fresh timestamp query parameter to avoid stale cached responses.
-If the verified published release SHA matches the local revision, use CURRENT SNAPSHOT.
-Otherwise use OFFLINE SNAPSHOT, explain that a complete online snapshot could not be verified,
-and use the bundled files. Never substitute WebFetch summaries for original evidence records.
-If no online access is permitted, use OFFLINE SNAPSHOT without requesting extra access.
+Use OFFLINE SNAPSHOT and state that the complete release assets could not be verified.
+Do not use the GitHub API, or substitute WebFetch summaries for original evidence records.
+Do not request additional access just to update the snapshot.
 
 ## STEP 3 — Answer
 

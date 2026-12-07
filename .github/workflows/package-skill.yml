@@ -43,7 +43,7 @@ jobs:
           helper = root / "scripts" / "refresh_snapshot.py"
           assert helper.is_file(), "Missing installed refresh helper"
           compile(helper.read_text(encoding="utf-8"), str(helper), "exec")
-          assert "WebFetch" in manifest.read_text(encoding="utf-8")
+          assert "releases/latest/download/substance-check.zip" in manifest.read_text(encoding="utf-8")
           frontmatter = manifest.read_text(encoding="utf-8").split("---", 2)
           assert len(frontmatter) == 3 and not frontmatter[0].strip()
           assert re.search(r"^name:\s*substance-check\s*$", frontmatter[1], re.M)
@@ -85,31 +85,17 @@ jobs:
           import tempfile
           mod = runpy.run_path(str(helper))
           payload = bundle.read_bytes()
-          tag = "skill-" + revision[:12]
-          prefix = "https://github.com/mchalakov/substance-check/releases/download/" + tag
-          import json
-          metadata = json.dumps({
-              "target_commitish": revision, "tag_name": tag,
-              "assets": [
-                  {"name": "substance-check.zip", "size": len(payload),
-                   "browser_download_url": prefix + "/substance-check.zip"},
-                  {"name": "SHA256SUMS.txt",
-                   "browser_download_url": prefix + "/SHA256SUMS.txt"},
-              ],
-          }).encode()
           checksum = (hashlib.sha256(payload).hexdigest() + "  substance-check.zip\n").encode()
           calls = []
           def fake_fetch(url):
               calls.append(url)
-              if "/releases/latest?refresh=" in url:
-                  return metadata
-              if url.endswith("/SHA256SUMS.txt"):
+              if url == mod["CHECKSUM_URL"]:
                   return checksum
-              if url.endswith("/substance-check.zip"):
+              if url == mod["ZIP_URL"]:
                   return payload
               raise AssertionError("Unexpected fetch URL")
           assert mod["refresh"](root, fake_fetch)["status"] == "CURRENT SNAPSHOT"
-          assert len(calls) == 1
+          assert calls == [mod["ZIP_URL"], mod["CHECKSUM_URL"]]
           with tempfile.TemporaryDirectory() as old:
               old_root = Path(old)
               (old_root / "references").mkdir()
