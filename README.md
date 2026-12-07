@@ -1,5 +1,7 @@
 # Substance Check
 
+[Български — какво е Substance Check и как се инсталира](docs/README.md)
+
 An open-source Agent Skill for investigating unexpected positive roadside drug screens following the lawful use of medicines, foods, drinks, supplements and personal-care products. Initial focus: Bulgaria and Dräger DrugTest 5000.
 
 ## Why this skill exists
@@ -26,7 +28,7 @@ Substance Check was created to make information about potential test interferenc
 - [Download ZIP](https://github.com/mchalakov/substance-check/releases/latest/download/substance-check.zip) — identical package with the conventional extension for upload interfaces that require it.
 - [All releases](https://github.com/mchalakov/substance-check/releases) — source revisions and SHA-256 checksums.
 
-Each successful packaging run on the main branch publishes the complete skill folder, including its reference data. Review the source before installation. In Claude, use Customize > Skills to upload the ZIP where supported. Other hosts may require a different import mechanism.
+Each successful packaging run on the main branch publishes the complete skill folder, including its reference data. Review the source before installation. In Claude, open Plugins (Customize > Skills in the older interface) and upload the ZIP where supported. Other hosts may require a different import mechanism.
 
 ### Install directly from GitHub
 
