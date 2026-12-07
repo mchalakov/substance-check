@@ -40,6 +40,9 @@ jobs:
           guidelines = root / "GUIDELINES.md"
           assert guidelines.is_file(), "Missing GUIDELINES.md"
           assert "<!-- END SUBSTANCE CHECK GUIDELINES -->" in guidelines.read_text(encoding="utf-8")
+          helper = root / "scripts" / "refresh_snapshot.py"
+          assert helper.is_file(), "Missing installed refresh helper"
+          compile(helper.read_text(encoding="utf-8"), str(helper), "exec")
           assert "WebFetch" in manifest.read_text(encoding="utf-8")
           frontmatter = manifest.read_text(encoding="utf-8").split("---", 2)
           assert len(frontmatter) == 3 and not frontmatter[0].strip()
@@ -53,8 +56,8 @@ jobs:
           )
           files = sorted(p for p in root.rglob("*") if p.is_file())
           assert not any(p.is_symlink() for p in root.rglob("*"))
-          # The current skill contains only its instructions and public text data.
-          assert all(p in {manifest, guidelines} or (
+          # Allow only the reviewed installed helper, instructions and public text data.
+          assert all(p in {manifest, guidelines, helper} or (
               p.relative_to(root).parts[0] == "references"
               and p.suffix in {".md", ".tsv"}
           ) for p in files), "Review unexpected package contents"
@@ -77,6 +80,54 @@ jobs:
               }
               assert z.read("substance-check/SKILL.md") == manifest.read_bytes()
               assert z.read("substance-check/GUIDELINES.md") == guidelines.read_bytes()
+          # Test refresh using this package with simulated public release responses.
+          import runpy
+          import tempfile
+          mod = runpy.run_path(str(helper))
+          payload = bundle.read_bytes()
+          tag = "skill-" + revision[:12]
+          prefix = "https://github.com/mchalakov/substance-check/releases/download/" + tag
+          import json
+          metadata = json.dumps({
+              "target_commitish": revision, "tag_name": tag,
+              "assets": [
+                  {"name": "substance-check.zip", "size": len(payload),
+                   "browser_download_url": prefix + "/substance-check.zip"},
+                  {"name": "SHA256SUMS.txt",
+                   "browser_download_url": prefix + "/SHA256SUMS.txt"},
+              ],
+          }).encode()
+          checksum = (hashlib.sha256(payload).hexdigest() + "  substance-check.zip\n").encode()
+          calls = []
+          def fake_fetch(url):
+              calls.append(url)
+              if "/releases/latest?refresh=" in url:
+                  return metadata
+              if url.endswith("/SHA256SUMS.txt"):
+                  return checksum
+              if url.endswith("/substance-check.zip"):
+                  return payload
+              raise AssertionError("Unexpected fetch URL")
+          assert mod["refresh"](root, fake_fetch)["status"] == "CURRENT SNAPSHOT"
+          assert len(calls) == 1
+          with tempfile.TemporaryDirectory() as old:
+              old_root = Path(old)
+              (old_root / "references").mkdir()
+              (old_root / "references/snapshot-revision.md").write_text("Commit: " + "0"*40 + "\n")
+              result = mod["refresh"](old_root, fake_fetch)
+              assert result["status"] == "LIVE", result
+              assert result["revision"] == revision
+              extracted = Path(result["root"])
+              assert (extracted / "GUIDELINES.md").read_bytes() == guidelines.read_bytes()
+              assert not (extracted / "scripts").exists()
+              assert not (extracted / "SKILL.md").exists()
+              shutil.rmtree(extracted.parent)
+              def bad_fetch(url):
+                  return b"bad" if url.endswith("/SHA256SUMS.txt") else fake_fetch(url)
+              assert mod["refresh"](old_root, bad_fetch)["status"] == "OFFLINE SNAPSHOT"
+              def no_network(url):
+                  raise OSError("network denied")
+              assert mod["refresh"](old_root, no_network)["status"] == "OFFLINE SNAPSHOT"
           shutil.copyfile(bundle, out / "substance-check.zip")
           names = ["substance-check.skill", "substance-check.zip"]
           (out / "SHA256SUMS.txt").write_text(
