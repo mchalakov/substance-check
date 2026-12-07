@@ -1,0 +1,3 @@
+# Contributing
+
+Contributions are welcome: source corrections, primary studies, documented interference reports, and improved translations. Include the exact source URL and location, assay, sample matrix, observation and limitations. Distinguish personal reports from verified results. Do not include personal data or upload third-party documents without permission. Do not submit instructions for manipulating or evading testing. Changes to evidence are reviewed separately from skill instructions.
