@@ -34,6 +34,11 @@ Examples: "Check Viruxan Forte" or "Is there any evidence or reported concern in
 - [Structured evidence](skills/substance-check/references/substance-index.tsv)
 - [Source registry](skills/substance-check/references/sources.md)
 - [Signal register](skills/substance-check/references/signal-register.md)
+- [Food, beverages and oral products](skills/substance-check/references/food-and-beverages.tsv)
+- [Test procedure and documentation](skills/substance-check/references/test-procedure.md) — available when specifically requested
+- [Independent studies](skills/substance-check/references/independent-studies.md)
+- [International practices](skills/substance-check/references/international-practices.md)
+- [Audit and discrepancies](skills/substance-check/references/audit.md)
 - [Regression cases](skills/substance-check/references/regression-cases.md)
 
 The four tables from [Pharmacoznanie.bg](https://pharmacoznanie.bg/false_positive_drug_test/) and the separate Framar medication list are secondary evidence, not an official safety list. The structured evidence is organized by ingredient, with source and sample-matrix limitations. Verify the exact formulation and original evidence. Source images are linked rather than redistributed.
