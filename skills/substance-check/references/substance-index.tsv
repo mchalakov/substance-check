@@ -1,0 +1,71 @@
+ingredient_en	ingredient_bg	reported_channel	bulgarian_product_examples	source_id	source_location	reported_observation	reported_concentration_ng_ml	matrix_scope	evidence_status
+pseudoephedrine hydrochloride	псевдоефедринов хидрохлорид	AMP;MET	Аспирин Комплекс; Грипекс Макс; Ериназе; Зиртек D; Ибупром Синус Макс; Кафетин Колд; Клариназе; Нурофен Стопколд; Олигрип Ден и Нощ; Снип Колд Флу; Тайлол Хот	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+ephedrine hydrochloride	ефедринов хидрохлорид	AMP	Бронхолитин	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+ephedrine hydrochloride + ethylmorphine hydrochloride	ефедринов хидрохлорид; етилморфинов хидрохлорид	AMP;OPI	Тусирол	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+phenylephrine	фенилефрин	AMP	Флудрекс Хот Дринк; Терафлу Макс Грип; Колдрекс; Колдрекс Макс Плюс Кашлица; Кафетин Колдмакс; Грипекс Хот Макс	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+bupropion	бупропион	AMP	Майсимба	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+sertraline	сертралин	AMP;BZO	Асентра; Золофт; Мисол; Сеталофт; Стимулотон	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+mebeverine	мебеверин	AMP	Дуспаталин	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+selegiline	селегилин	AMP	Юмакс; Селегос	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+methylphenidate	метилфенидат	AMP	Концерта; Риталин (analogue named in source)	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+aripiprazole	арипипразол	AMP	Зикалор; Арипикон; Абилифай; Абизол	PHARM	table 1	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+bisoprolol	бизопролол	AMP	Бизолен; Бизокон; Бизогамма; Бизостад; Бизохексал; Бипрол; Блокбис; Кардоритъм; Конкор АМ; Конкор; Лодоз; Престилол; Тевабисопрол; Тирез	PHARM	table 1–2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+metformin	метформин	AMP	Янумет; Сиофор; Неоформин XR; Метформин Екофарм; Метфомакс XR Комби; Метфокон XR; Метфодиаб; Метфогамма; Меглюкон XR; Ксигдуо; Джентадуето; Далтекс; Глюкофаж XR	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+fenofibrate	фенофибрат	AMP	Холиб; Фибранор; Липантил Супра; Липантил 200М	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+atenolol	атенолол	AMP	Атенолол Софарма	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+hydroxychloroquine sulfate	хидроксихлорохинов сулфат	AMP	Моривид	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+tramadol	трамадол	AMP	Трамадол Стада; Паратрамол; Дорета	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+amantadine	амантадин	AMP	ПК-Мерц	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+codeine	кодеин	OPI	Ацефеин; Паракофдал; Солпадеин; Солпадеин Солюбъл; Кафетин Форте	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+poppy seed alkaloids	алкалоиди в маково семе	OPI	Маково семе	PHARM	table 2	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+levofloxacin	левофлоксацин	OPI	Адифлокс; Вивекс; Левокса; Левофлоксацин Екофарм; Неофлоксацин; Таваник; Флексид; Фовелид	PHARM	table 2–3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+lidocaine	лидокаин	COC	Ангал Лимон спрей; Ангал Лимон таблетки; Иновокс Експрес Мед и Лимон; Милгамма N ампули; Орофар спрей; Стрепсилс Плюс; Трахизан; Лидокаин ампули	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+hydroxyzine hydrochloride	хидроксизинов хидрохлорид	BZO	Атаракс; Неуролакс	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+phenobarbital	фенобарбитал	BZO	Белeргамин; Седалгин Нео	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+lorazepam	лоразепам	BZO	Лорапам	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+diazepam	диазепам	BZO	Диазепам Софарма; Диазепам Актавис	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+clonazepam	клоназепам	BZO	Клоназепам TZF; Клонакса; Клонарекс	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+bromazepam	бромазепам	BZO	Лексотан	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+alprazolam	алпразолам	BZO	Ксанакс	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+trazodone	тразодон	BZO	Тритико XR; Тритико AC	PHARM	table 3	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+ibuprofen	ибупрофен	THC	Бруфен Ретард; Долорен; Ибулек; Ибупром Спринт Макс; Ибупром Форте; Ибупрофен POLFA; Ибурапид; Кафетин Менструал; Лекадол Комплекс; Метафен Макс; МИГ 400; Нурофен Експрес; Нурофен Фемина Форте; Оклис; Нуролин Дуо; Параболин Макс; Флексистад	PHARM	table 3–4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+naproxen	напроксен	THC	Вимово; Налгезин; Налгезин Форте	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+pantoprazole	пантопразол	THC	Контролок; Нолпаза; Панпразол; Пулсет; Празолид	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+diclofenac	диклофенак	THC	Наклофен Дуо; Диклофенак Чайкафарма; Диклофенак Дуо; Диклорапид; Диклоневровит; Диклопрам; Глимбакс спрей; Глимбакс разтвор; Геровит; Волтарен супозитории; Волтарен Ретард; Алмирал таблетки; Алмирал ампули	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+cannabinoids	канабиноиди	THC	Hemp extract oils and capsules	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+dextromethorphan	декстрометорфан	MTD;OPI	Грипекс Макс; Грипекс; Грипекс Хот Синус; Демефан; Кафетин Колд	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+diphenhydramine hydrochloride	дифенхидраминов хидрохлорид	MTD	Димекс; Калмабен	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+verapamil	верапамил	MTD	Верапамил Софарма; Верапамил Чайкафарма; Верогалид ER; Изоптин SR; Тарка	PHARM	table 4	possible cross-reactivity		mixed assay/matrix not resolved per row	secondary report
+morphine	морфин	OPI		FRAMAR	p.1; product examples p.2	positive as reported	20	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+codeine	кодеин	OPI	Солпадеин; Ацефеин; Паракофдал; Седалгин Нео	FRAMAR	p.1; product examples p.2	positive as reported	25	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+naloxone	налоксон	OPI		FRAMAR	p.1; product examples p.2	positive as reported	1000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+oxycodone	оксикодон	OPI		FRAMAR	p.1; product examples p.2	positive as reported	1000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+alprazolam	алпразолам	BZO	Ксанакс	FRAMAR	p.1; product examples p.2	positive as reported	10	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+bromazepam	бромазепам	BZO	Лексотан	FRAMAR	p.1; product examples p.2	positive as reported	70	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+clonazepam	клоназепам	BZO	Клонарекс; Ривотрил	FRAMAR	p.1; product examples p.2	positive as reported	15	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+diazepam	диазепам	BZO		FRAMAR	p.1; product examples p.2	positive as reported	15	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+lorazepam	лоразепам	BZO	Лорапам	FRAMAR	p.1; product examples p.2	positive as reported	200	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+midazolam	мидазолам	BZO	Дормикум	FRAMAR	p.1; product examples p.2	positive as reported	40	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+cannabidiol	канабидиол	THC	CBD	FRAMAR	p.1; product examples p.2	positive as reported	90000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+cannabinol	канабинол	THC	CBN	FRAMAR	p.1; product examples p.2	positive as reported	350	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+dopamine	допамин	AMP		FRAMAR	p.1; product examples p.2	positive as reported	40000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+chloroquine	хлороквин	MET	Резохин	FRAMAR	p.1; product examples p.2	positive as reported	1000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+ephedrine	ефедрин	MET	Бронхолитин; Бронхотон	FRAMAR	p.1; product examples p.2	positive as reported	50000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+procaine	прокаин	MET		FRAMAR	p.1; product examples p.2	positive as reported	4000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+pseudoephedrine	псевдоефедрин	MET	Кларинаре; Ериназе; Зиртек-D; Ибупром Синус; Нурофен Стопколд; Тайлол Хот; Грипекс; Кафетин Колд	FRAMAR	p.1; product examples p.2	positive as reported	100000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+diphenhydramine	дифенхидрамин	MTD	Калмабен; Димекс	FRAMAR	p.1; product examples p.2	positive as reported	120000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+methadone	метадон	MTD		FRAMAR	p.1; product examples p.2	positive as reported	20	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+pheniramine	фенирамин	MTD	Фервекс	FRAMAR	p.1; product examples p.2	positive as reported	1000	oral fluid; source labels device Drugcheck 5000	secondary report; primary verification pending
+tramadol	трамадол			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+ibuprofen	ибупрофен			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+caffeine	кофеин			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+nicotine	никотин			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+tetracycline	тетрациклин			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+naproxen	напроксен			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+acetylsalicylic acid	ацетилсалицилова киселина			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+ascorbic acid	аскорбинова киселина			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+paracetamol	парацетамол			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+phenobarbital	фенобарбитал			FRAMAR	p.2	reported non-detection under source condition	<10000	oral fluid; source labels device Drugcheck 5000	conditional secondary report; not a clearance threshold
+dextromethorphan	декстрометорфан		Демефан	FRAMAR	p.1	additional substance in source; no measured reaction stated		not specified	secondary report; not a positive observation
+tofisopam	тофизопам		Грандаксин	FRAMAR	p.1	additional substance in source; no measured reaction stated		not specified	secondary report; not a positive observation
+cinolazepam	цинолазепам		Геродорм	FRAMAR	p.1	additional substance in source; no measured reaction stated		not specified	secondary report; not a positive observation
