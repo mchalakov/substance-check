@@ -15,3 +15,7 @@
 
 ## Applied in this update
 Added procedure reference, 13 manufacturer oral-product observations, 11 independent food/product observations, 3 existing signal entries, research leads and international context. Verified manufacturer English text and NHTSA key page images. Manufacturer screenshots unavailable. No original 70-row substance dataset replacements applied; complete independent extraction and visual spelling verification remain pending.
+
+## Follow-up import — 2026-12-07
+
+The full contributor extraction has now been received and imported (243 evidence records and 164 product rows). The earlier missing-files statement is superseded. See independent-extraction-guide.md for verification scope, source IDs, confirmed image readings and unresolved issues. The Dräger 2022 T1/T2 and section 7.1 data were checked against PDF text; screenshot access failed. The four Pharmacoznanie images were visually inspected. Source-reported classifications and contradictory observations are retained with context; not all study or legal assertions have been verified. This is not independent expert review.
