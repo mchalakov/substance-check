@@ -28,6 +28,7 @@ jobs:
           set -euo pipefail
           python3 - <<'PY'
           import hashlib
+          import os
           import re
           import shutil
           import zipfile
@@ -40,6 +41,12 @@ jobs:
           assert len(frontmatter) == 3 and not frontmatter[0].strip()
           assert re.search(r"^name:\s*substance-check\s*$", frontmatter[1], re.M)
           assert re.search(r"^description:\s*\S", frontmatter[1], re.M)
+          revision = os.environ["GITHUB_SHA"]
+          assert re.fullmatch(r"[0-9a-f]{40}", revision)
+          (root / "references" / "snapshot-revision.md").write_text(
+              f"# Packaged snapshot revision\n\nCommit: {revision}\n",
+              encoding="utf-8",
+          )
           files = sorted(p for p in root.rglob("*") if p.is_file())
           assert not any(p.is_symlink() for p in root.rglob("*"))
           # The current skill contains only its instructions and public text data.

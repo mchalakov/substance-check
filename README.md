@@ -42,7 +42,7 @@ To share with an AI assistant:
 
 Direct source: [SKILL.md](skills/substance-check/SKILL.md) · [Raw SKILL.md](https://raw.githubusercontent.com/mchalakov/substance-check/main/skills/substance-check/SKILL.md).
 
-An uploaded skill is a snapshot, not an automatic update subscription. Reinstall or use your host's supported skill update mechanism when a new release is available. No dedicated server or API key is required by the skill itself; installation and web access depend on the host.
+An uploaded skill remains an installed snapshot. Starting with the online-first bootstrap release, the skill checks the public GitHub main revision on first use in a conversation when the host permits web access. It can consult updated project guidance and relevant reference files pinned to that revision without reinstalling. The bundle records its source commit for comparison and remains available as an offline fallback. This does not overwrite the installed skill or guarantee live updates on every host. Older installations must be replaced once to obtain the bootstrap. No dedicated server, MCP connection, or API key is required by the skill itself; installation and web access depend on the host.
 
 Examples: "Check Viruxan Forte" or "Is there any evidence or reported concern involving Red Bull, soy sauce or poppy seeds?"
 
