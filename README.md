@@ -20,11 +20,29 @@ Substance Check was created to make information about potential test interferenc
 
 ## Installation and usage
 
+### Download the packaged skill
+
+- [Download Substance Check (.skill)](https://github.com/mchalakov/substance-check/releases/latest/download/substance-check.skill) — ZIP-format Agent Skill bundle.
+- [Download ZIP](https://github.com/mchalakov/substance-check/releases/latest/download/substance-check.zip) — identical package with the conventional extension for upload interfaces that require it.
+- [All releases](https://github.com/mchalakov/substance-check/releases) — source revisions and SHA-256 checksums.
+
+Each successful packaging run on the main branch publishes the complete skill folder, including its reference data. Review the source before installation. In Claude, use Customize > Skills to upload the ZIP where supported. Other hosts may require a different import mechanism.
+
+### Install directly from GitHub
+
+For agents supported by the [Skills CLI](https://github.com/vercel-labs/skills):
+
 ```sh
 npx skills add mchalakov/substance-check --skill substance-check
 ```
 
-Alternatively, ask a web-enabled agent to read the skill and all relevant references from this repository. No dedicated server or API key is required by the skill itself; agent availability and web access depend on the host.
+To share with an AI assistant:
+
+> Review and install the Substance Check Agent Skill from https://github.com/mchalakov/substance-check/tree/main/skills/substance-check using your supported skill installation process, with my approval where required. If installation is unavailable, use the skill and its relevant references in this conversation and tell me that it has not been installed.
+
+Direct source: [SKILL.md](skills/substance-check/SKILL.md) · [Raw SKILL.md](https://raw.githubusercontent.com/mchalakov/substance-check/main/skills/substance-check/SKILL.md).
+
+An uploaded skill is a snapshot, not an automatic update subscription. Reinstall or use your host's supported skill update mechanism when a new release is available. No dedicated server or API key is required by the skill itself; installation and web access depend on the host.
 
 Examples: "Check Viruxan Forte" or "Is there any evidence or reported concern involving Red Bull, soy sauce or poppy seeds?"
 
