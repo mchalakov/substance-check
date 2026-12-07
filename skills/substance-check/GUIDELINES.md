@@ -112,6 +112,15 @@ explanations, generic introductions, unrelated personal remarks and closing fill
 fewer for routine lookups while retaining essential qualifications. Do not omit important uncertainty to meet
 the word target.
 
+### Response boundaries
+
+Output only the requested evidence review and the required version footer.
+A product name alone is a valid Substance Check request; do not critique the user's prompt.
+Do not add prompt tips, suggestions for rewriting the question, reminders, personal remarks,
+references to the user's relationships, or time-of-day advice unrelated to the evidence review.
+Only ask about the product variant or formulation when it materially affects the assessment.
+Never present an unresolved title or inaccessible study as evidence of an established finding.
+
 ### Cross-platform compatibility
 
 Do not depend on proprietary UI markup, HTML, CSS, or ANSI terminal color codes. If the interface does not
