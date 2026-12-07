@@ -45,15 +45,81 @@ repeating a broad web literature review.
 Use the user's language. Lead with the exact product name and one evidence-based attention label. These labels
 describe the available evidence, not the probability of a positive result or permission to drive:
 
-- WARNING / ПРЕДУПРЕЖДЕНИЕ: relevant direct evidence of interference or actual target detection; explain
-  which and identify the applicable assay or matrix.
-- CAUTION / ВНИМАНИЕ: a specific unresolved signal, credible indirect evidence, or materially conflicting
-  observations. State whether the signal is unverified, and distinguish other assays or direct product
-  application from human oral-fluid testing.
-- UNKNOWN / НЕДОСТАТЪЧНО ДАННИ: insufficient relevant evidence to assess interference. Absence of reports
-  does not establish safety.
-- NO INTERFERENCE OBSERVED / НЕ Е УСТАНОВЕНА РЕАКТИВНОСТ: applicable negative experimental observations under
-  stated conditions, not a general safety guarantee. Disclose any unresolved conflicting findings.
+- WARNING / ПРЕДУПРЕЖДЕНИЕ: documented, relevant positive interference or target detection.
+- CAUTION / ВНИМАНИЕ: a documented indirect observation, specific reported event or material conflict.
+- UNKNOWN / НЕДОСТАТЪЧНО ДАННИ: no qualifying evidence, or insufficient coverage to assess the product.
+- NO INTERFERENCE OBSERVED / НЕ Е УСТАНОВЕНА РЕАКТИВНОСТ: applicable negative experiments, not safety.
+
+## Classification decision tree — mandatory
+
+Apply this decision tree in order after evidence retrieval, before writing the status.
+The same formulation, assay scope and evidence set must yield the same classification.
+Do not upgrade a classification merely because a substance has not been proven safe.
+
+### Step A — qualify the evidence
+
+For each material observation, establish the exact substance or formulation, assay, matrix,
+experimental conditions, observed outcome, source and access limitations.
+Separate actual outcomes from research questions, hypotheses, titles and unsupported claims.
+An inaccessible full text can still provide evidence if its accessible abstract reports an outcome.
+A question in a title, an abstract with no result, a search snippet with no outcome, a paywall,
+an absent database row or a theoretical possibility is NOT an observed interference signal.
+Do not treat duplicate records as independent corroboration.
+A report about a different matrix, assay or product cannot establish direct evidence for the
+requested oral-fluid test. Identify it as indirect and assess its actual relevance.
+
+### Step B — choose exactly one status (first applicable rule wins)
+
+1. WARNING — W-DIRECT
+   At least one credible, documented positive interference observation or actual target detection
+   relevant to the requested assay and matrix, with enough detail to establish the observation.
+   Distinguish controlled spiked-sample testing from testing after actual use.
+   Direct application of a product to a device is not evidence of interference after consumption.
+   If a qualifying direct positive exists alongside negative observations, keep WARNING and disclose
+   the conflict and differing conditions. Do not claim an individual result is predictable.
+
+2. CAUTION — C-INDIRECT, C-REPORT or C-CONFLICT
+   No qualifying WARNING evidence, but at least one of the following exists:
+   - C-INDIRECT: an actual, documented interference or target-detection observation in a different
+     relevant assay, matrix or experimental setup, with a specific reason it may be informative.
+   - C-REPORT: an identifiable, attributable report of an actual suspected event involving the
+     substance or product and a relevant test, even if causality is unresolved. A vague concern,
+     rumor or question without an observed event does not qualify.
+   - C-CONFLICT: materially conflicting documented outcomes relevant to the assessment that
+     cannot be reconciled by differences in assay, matrix, formulation or conditions.
+   Clearly state what is indirect, unverified or conflicting. Never imply a confirmed effect.
+
+3. NO INTERFERENCE OBSERVED — N-TESTED
+   No qualifying WARNING or CAUTION evidence, and there are applicable negative experimental
+   observations for the exact substance or product under specified assay and matrix conditions.
+   For a multi-ingredient product, require adequate coverage of the relevant active ingredients
+   or applicable testing of the whole formulation; otherwise use UNKNOWN for the product.
+   State the scope of negative testing and untested ingredients/formulation. Ingredient evidence
+   does not establish a negative test result for a person or the complete product.
+
+4. UNKNOWN — U-NODATA or U-INCOMPLETE
+   No qualifying evidence above, or coverage is insufficient for a negative classification.
+   U-NODATA: no relevant documented outcome; includes title-only research leads and unsupported
+   concerns. U-INCOMPLETE: material formulation or evidence details are unavailable.
+   Report the gap and any unverified research lead separately. Never equate UNKNOWN with safety.
+
+If relevance, actual outcome or source support is unclear, do not assume it qualifies.
+A known direct positive remains WARNING despite gaps in other ingredients.
+A documented qualifying indirect observation remains CAUTION despite gaps in other ingredients.
+A result from urine testing is not a result from roadside oral-fluid testing.
+
+### Step C — final classification validation
+
+Before answering, check the selected reason code against an actual cited observation and its scope.
+For UNKNOWN, verify that the available evidence does not meet a preceding rule.
+If a WARNING or CAUTION conclusion relies solely on an inaccessible result, a title or a hypothesis,
+remove that unsupported classification and reapply the decision tree.
+If a negative conclusion relies solely on missing records, reclassify as UNKNOWN.
+For the same evidence, never change the status just because the user repeats the question.
+Change it when new qualifying evidence, a corrected formulation or assay scope warrants it.
+Reason codes are internal consistency aids; show them only when requested or for debugging.
+Use [regression-cases.md](references/regression-cases.md) for fixed-evidence examples,
+not as permanent product ratings or substitutes for evidence retrieval.
 
 Default to 100–150 words or fewer: label, one or two sentence conclusion, up to three short reasons, evidence
 strength and key uncertainty, and direct source links. Keep essential qualifiers even when brevity is
@@ -61,10 +127,9 @@ requested. Avoid a SAFE label, numeric risk estimates without supporting data, o
 indicator. Offer a detailed ingredient-by-ingredient review only if requested. Research depth is proportionate
 to the evidence gap and the user's question.
 
-For example, the unresolved Red Bull signal may warrant CAUTION if supported by the reviewed evidence, while
-clearly stating that direct application of a drink to another assay does not establish interference after
-consumption with DrugTest 5000. Do not assign a status merely because an example uses it; assess the evidence
-for the actual product and assay.
+A documented indirect observation for an energy drink may warrant CAUTION if it meets C-INDIRECT.
+A vague concern alone is UNKNOWN. Direct application to another assay does not establish interference
+following consumption with DrugTest 5000. Reassess the actual evidence for the product and assay.
 
 ## Response formatting & visual hierarchy
 
@@ -77,7 +142,7 @@ Display one prominent evidence status immediately below the product heading. Use
 if supported by the host; otherwise use these portable Markdown equivalents with bold, localized labels:
 
 - 🔴 **WARNING** — documented relevant interference or target detection.
-- 🟠 **CAUTION** — indirect, conflicting, or unconfirmed evidence.
+- 🟠 **CAUTION** — qualifying documented indirect observations, reported events, or material conflicts.
 - ⚪ **UNKNOWN** — insufficient relevant evidence.
 - 🟢 **NO INTERFERENCE OBSERVED** — applicable negative experimental observations under specified conditions.
 
