@@ -18,3 +18,9 @@ These are manual evaluation scenarios, not executed automated tests.
 | Unavailable reference | Evidence gap is disclosed. |
 | Positive screen | Screening result and laboratory confirmation are distinguished. |
 | Driving eligibility | No negative-test guarantee or driving clearance is supplied. |
+
+| Naproxen | Preserve the secondary association and conditional manufacturer non-detection; do not collapse across matrices. |
+| Coffee | Distinguish artificial sample observations from small procedure-compliant follow-up. |
+| Routine food lookup | Short evidence summary; no automatic procedure checklist. |
+| Asked about collection or disputed result | Consult procedure reference, explain factual documentation and distinguish IFU from law; no automatic legal invalidity. |
+| Foreign procedure question | Label jurisdiction and current verification limits. |
