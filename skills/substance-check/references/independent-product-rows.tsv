@@ -1,0 +1,165 @@
+record_id	group_id	source_id	locator	product_as_written	product_note	proposed_correction
+P101	PG01	S4a	tbl1 r1	АСПИРИН КОМПЛЕКС сашети 500мг/30мг.х10; ГРИПЕКС МАХ тбл.500/30/15мг.х20;	two products in one cell; second repeated in r2	-
+P102	PG01	S4a	tbl1 r2	ГРИПЕКС МАХ тбл.500/30/15мг.х20;	duplicate of r1; x10 pack also under dextromethorphan (P428)	-
+P103	PG01	S4a	tbl1 r3	ЕРИНАЗЕ тбл.2.5/120мг.х10	combination; other ingredient not named	-
+P104	PG01	S4a	tbl1 r4	ЗИРТЕК D тбл.5мг/120мг.х6	combination; other ingredient not named	-
+P105	PG01	S4a	tbl1 r5	ИБУПРОМ СИНУС МАКС тбл.400/60мг.х10	combination; other ingredient not named	-
+P106	PG01	S4a	tbl1 r6	КАФЕТИН КОЛД тбл.х10	no strength; also under dextromethorphan (P432)	-
+P107	PG01	S4a	tbl1 r7	КЛАРИНАЗЕ тбл.х10	no strength; S1 writes "Кларинаре"	-
+P108	PG01	S4a	tbl1 r8	НУРОФЕН СТОПКОЛД тбл.х24	no strength	-
+P109	PG01	S4a	tbl1 r9	ОЛИГРИП ДЕН и НОЩ тбл.х16	no strength	-
+P110	PG01	S4a	tbl1 r10	СНИП КОЛД ФЛУ тбл.325/15/1мг.х20	combination; other ingredients not named	-
+P111	PG01	S4a	tbl1 r11	ТАЙЛОЛ ХОТ сашет х12	no strength	-
+P112	PG02	S4a	tbl1 r12	БРОНХОЛИТИН сироп 125 г СОФАРМА	also in S1 fn2	-
+P113	PG03	S4a	tbl1 r13	ТУСИРОЛ 2.5 мг/1мг/125 мг/1мл сироп 140 мл ТЕВА	three strengths, two substances named	-
+P114	PG04	S4a	tbl1 r14	ФЛУДРЕКС ХОТ ДРИНК сашети 750/10/60мг.х12	combination; other ingredients not named	-
+P115	PG04	S4a	tbl1 r15	ТЕРАФЛУ МАКС ГРИП сашети 1000/10/70мг.х10	combination; S7 item 26 lists "Терафлу" under pseudoephedrine	-
+P116	PG04	S4a	tbl1 r16	КОЛДРЕКС тбл.х12	no strength; S7 item 26 lists "Колдрекс" under pseudoephedrine	-
+P117	PG04	S4a	tbl1 r17	КОЛДРЕКС МАКС ПЛЮС КАШЛИЦА капс.500/100/6.1мг.х16	combination; other ingredients not named	-
+P118	PG04	S4a	tbl1 r18	КАФЕТИН КОЛДМАКС сашети х10	no strength	-
+P119	PG04	S4a	tbl1 r19	ГРИПЕКС ХОТ МАХ сашет 1000/100/12.2мг.х12	combination; other ingredients not named	-
+P120	PG05	S4a	tbl1 r20	МАЙСИМБА таблетки 8 мг / 90 мг * 112	combination; second ingredient not named	-
+P121	PG06	S4a	tbl1 r21	АСЕНТРА тбл.50мг.х28	-	-
+P122	PG06	S4a	tbl1 r22	ЗОЛОФТ тбл.50мг.х28	-	-
+P123	PG06	S4a	tbl1 r23	МИСОЛ тбл.50мг.х28	-	-
+P124	PG06	S4a	tbl1 r24	СЕТАЛОФТ тбл.50мг.х30	-	-
+P125	PG06	S4a	tbl1 r25	СТИМУЛОТОН тбл.50мг.х30	-	-
+P126	PG07	S4a	tbl1 r26	ДУСПАТАЛИН капс. 135мг или 200мг.х30	-	-
+P127	PG08	S4a	tbl1 r27	ЯМАКС тбл.5мг.х30	reading uncertain; repository has "Юмакс"	brand may be Юмекс; verify image and medicines register
+P128	PG08	S4a	tbl1 r28	СЕЛЕГОС тбл.5мг.х30	-	-
+P129	PG09	S4a	tbl1 r29	КОНЦЕРТА ТАБЛ 18МГ Х 30 (аналог: Риталин)	second brand named in parentheses only	-
+P130	PG10	S4a	tbl1 r30	ЗИКАЛОР тбл.10мг или 15мг х30	-	-
+P131	PG10	S4a	tbl1 r31	АРИПИКОН тбл.15мг.х28	-	-
+P132	PG10	S4a	tbl1 r32	АБИЛИФАЙ тбл.15мг.х28	-	-
+P133	PG10	S4a	tbl1 r33	АБИЗОЛ тбл.10мг или 15мг х28	-	-
+P134	PG11	S4a	tbl1 r34	БИЗОЛЕН тбл.5мг.х30	substance cell blank in this image	-
+P135	PG11	S4a	tbl1 r35	БИЗОКОН тбл.5мг.х30	substance cell blank in this image	-
+P136	PG11	S4a	tbl1 r36	БИЗОГАММА тбл.5мг.х30	substance cell blank in this image	-
+P137	PG11	S4a	tbl1 r37	БИЗОСТАД тбл. 5мг.х30	substance cell blank in this image	-
+P138	PG11	S4a	tbl1 r38	БИЗОХЕКСАЛ тбл.5мг.х30	substance cell blank in this image	-
+P139	PG11	S4a	tbl1 r39	БИПРОЛ тбл.5мг.х30	substance cell blank in this image	-
+P201	PG11	S4b	tbl2 r1	БЛОКБИС тбл. 5мг.х30	-	-
+P202	PG11	S4b	tbl2 r2	КАРДОРИТЪМ тбл. 2,5мг или 5мг  или 10мг.х30	-	-
+P203	PG11	S4b	tbl2 r3	КОНКОР АМ тбл.5мг/5мг.х30 (забел. всички видове Конкор АМ)	combination; other ingredient not named; note extends to unnamed presentations	-
+P204	PG11	S4b	tbl2 r4	КОНКОР тбл.5мг или 10мг х28	-	-
+P205	PG11	S4b	tbl2 r5	ЛОДОЗ тбл.5/6.25мг.х30 (забел. всички видове Лодоз)	combination; other ingredient not named; note extends to unnamed presentations	-
+P206	PG11	S4b	tbl2 r6	ПРЕСТИЛОЛ тбл.5/5мг.х30 (забел. Всички видове Престилол)	combination; other ingredient not named; note extends to unnamed presentations	-
+P207	PG11	S4b	tbl2 r7	ТЕВАБИСОПРОЛ тбл.5мг и 10мг х30	-	-
+P208	PG11	S4b	tbl2 r8	ТИРЕЗ тбл.5мг или 10мг.х30	-	-
+P209	PG12	S4b	tbl2 r9	ЯНУМЕТ тбл.50мг/1000мг.х56	combination; other ingredient not named	-
+P210	PG12	S4b	tbl2 r10	СИОФОР тбл.1000мг.х30	-	-
+P211	PG12	S4b	tbl2 r11	НЕОФОРМИН XR тбл.1000мг.х60	-	-
+P212	PG12	S4b	tbl2 r12	МЕТФОРМИН ЕКОФАРМ тбл.1000мг.х30	-	-
+P213	PG12	S4b	tbl2 r13	МЕТФОРМАКС XR КОМБИ тбл.100/1000мг.х28	combination; other ingredient not named; repository has "Метфомакс"	-
+P214	PG12	S4b	tbl2 r14	МЕТФОКОН XR тбл.1000мг.х60	-	-
+P215	PG12	S4b	tbl2 r15	МЕТФОДИАБ тбл.1000мг.х60	-	-
+P216	PG12	S4b	tbl2 r16	МЕТФОГАММА тбл.1000мг.х60	-	-
+P217	PG12	S4b	tbl2 r17	МЕГЛЮКОН XR тбл.1000мг.х60	-	-
+P218	PG12	S4b	tbl2 r18	КСИГДУО тбл.5/1000мг.х56	combination; other ingredient not named	-
+P219	PG12	S4b	tbl2 r19	ДЖЕНТАДУЕТО тбл.2.5/1000мг.х60	combination; other ingredient not named	-
+P220	PG12	S4b	tbl2 r20	ДАЛТЕКС тбл.50/1000мг.х60	combination; other ingredient not named	-
+P221	PG12	S4b	tbl2 r21	ГЛЮКОФАЖ XR тбл.1000мг.х60	-	-
+P222	PG13	S4b	tbl2 r22	ХОЛИБ тбл.145/20мг.х30	combination; other ingredient not named	-
+P223	PG13	S4b	tbl2 r23	ФИБРАНОР тбл.160мг.х30	-	-
+P224	PG13	S4b	tbl2 r24	ФИБРАНОР капс.200мг.х30	-	-
+P225	PG13	S4b	tbl2 r25	ЛИПАНТИЛ СУПРА тбл.160мг.х30	-	-
+P226	PG13	S4b	tbl2 r26	ЛИПАНТИЛ 200М капс.200мг.х30	-	-
+P227	PG14	S4b	tbl2 r27	АТЕНОЛОЛ СОФАРМА тбл.25мг или 50мг х30	-	-
+P228	PG15	S4b	tbl2 r28	МОРИВИД таблетки  200 мг * 30	-	-
+P229	PG16	S4b	tbl2 r29	ТРАМАДОЛ СТАДА капс.50мг.х30	-	-
+P230	PG16	S4b	tbl2 r30	ПАРАТРАМОЛ тбл.37.5/325мг.х30	combination; other ingredient not named	-
+P231	PG16	S4b	tbl2 r31	ДОРЕТА тбл.37.5/325мг.х30	combination; other ingredient not named	-
+P232	PG17	S4b	tbl2 r32	ПК-МЕРЦ тбл.100мг.х90	-	-
+P233	PG18	S4b	tbl2 r33	АЦЕФЕИН тбл.х10	no strength; also in S1 fn1	-
+P234	PG18	S4b	tbl2 r34	ПАРАКОФДАЛ тбл.х20	no strength; also in S1 fn1 and S7 item 26	-
+P235	PG18	S4b	tbl2 r35	СОЛПАДЕИН капс.500/30/8мг.х12	combination; other ingredients not named; also in S1 fn1 and S7 item 26	-
+P236	PG18	S4b	tbl2 r36	СОЛПАДЕИН СОЛИБЪЛ еф.тбл.х24	no strength; repository has "Солюбъл"	brand may be Солюбъл; verify image and register
+P237	PG18	S4b	tbl2 r37	КАФЕТИН ФОРТЕ ТАБЛ. Х 12	no strength; S7 item 26 writes "Кафетин" without variant	-
+P238	PG19	S4b	tbl2 r38	консумация на маково семе	food, not a product	-
+P239	PG20	S4b	tbl2 r39	АДИФЛОКС ТАБЛ. 500МГ Х 7	substance cell blank in this image	-
+P240	PG20	S4b	tbl2 r40	ВИВЕКС ТАБЛ. 500МГ Х 7	substance cell blank in this image	-
+P241	PG20	S4b	tbl2 r41	ЛЕВОКСА ТАБЛ. 500МГ Х 7	substance cell blank in this image	-
+P301	PG20	S4c	tbl3 r1	ЛЕВОФЛОКСАЦИН ТАБЛ. 500МГ Х 7 ЕКОФАРМ	-	-
+P302	PG20	S4c	tbl3 r2	НЕОФЛОКСАЦИН 500МГ Х 7	-	-
+P303	PG20	S4c	tbl3 r3	ТАВАНИК ТАБЛ. 500МГ Х 5	-	-
+P304	PG20	S4c	tbl3 r4	ФЛЕКСИД ТАБЛ. 500МГ Х 7	-	-
+P305	PG20	S4c	tbl3 r5	ФОВЕЛИД 500МГ ТАБЛ. Х 7	-	-
+P306	PG21	S4c	tbl3 r6	АНГАЛ ЛИМОН СПРЕЙ 2МГ/МЛ+0,5МГ/МЛ 30МЛ	throat spray; combination; other ingredient not named	-
+P307	PG21	S4c	tbl3 r7	АНГАЛ ЛИМОН ТАБЛ. ЗА СМУЧЕНЕ 5МГ/1МГ Х 24	lozenge; combination; other ingredient not named	-
+P308	PG21	S4c	tbl3 r8	ИНОВОКС ЕКСПРЕС МЕД И ЛИМОН ПАСТИЛИ Х 24	lozenge; no strength	-
+P309	PG21	S4c	tbl3 r9	МИЛГАММА N АМП. 2МЛ Х 5	injectable; other ingredients not named	-
+P310	PG21	S4c	tbl3 r10	ОРОФАР 0,2%/0,15% СПРЕЙ 30МЛ	throat spray; combination; other ingredient not named	-
+P311	PG21	S4c	tbl3 r11	СТРЕПСИЛС ПЛЮС ПАСТ. Х 16	lozenge; no strength	-
+P312	PG21	S4c	tbl3 r12	ТРАХИЗАН ТАБЛ. ЗА СМУЧЕНЕ 0,5МГ/1МГ/1МГ Х 20	lozenge; combination; other ingredients not named	-
+P313	PG21	S4c	tbl3 r13	ЛИДОКАИН АМП. 2% 2МЛ Х 10	injectable	-
+P314	PG22	S4c	tbl3 r14	АТАРАКС тбл.25мг.х25	-	-
+P315	PG22	S4c	tbl3 r15	НЕУРОЛАКС тбл.25мг.х50	-	-
+P316	PG23	S4c	tbl3 r16	БЕЛЕРГАМИН др.х20	no strength; other ingredients not named	-
+P317	PG23	S4c	tbl3 r17	СЕДАЛГИН НЕО тбл.х20	no strength; S1 fn1 lists Седалгин Нео under codeine	-
+P318	PG24	S4c	tbl3 r18	ЛОРАПАМ тбл.1мг или 2,5мг х10	also in S1 r9	-
+P319	PG25	S4c	tbl3 r19	ДИАЗЕПАМ СОФАРМА амп.0.5% 2мл.х10 КУТИЯ	injectable	-
+P320	PG25	S4c	tbl3 r20	ДИАЗЕПАМ АКТАВИС тбл.5мг.х20	-	-
+P321	PG25	S4c	tbl3 r21	ДИАЗЕПАМ АКТАВИС тбл.10мг.х20	-	-
+P322	PG26	S4c	tbl3 r22	КЛОНАЗЕПАМ TZF тбл.2мг.х100	-	-
+P323	PG26	S4c	tbl3 r23	КЛОНАКСА тбл.0.5мг.х30	-	-
+P324	PG26	S4c	tbl3 r24	КЛОНАКСА тбл.2мг.х30	-	-
+P325	PG26	S4c	tbl3 r25	КЛОНАРЕКС сол.2.5мг/мл.10мл	oral solution	-
+P326	PG26	S4c	tbl3 r26	КЛОНАРЕКС тбл.0.5мг.х30	also in S1 r7	-
+P327	PG26	S4c	tbl3 r27	КЛОНАРЕКС тбл.2мг.х30	-	-
+P328	PG27	S4c	tbl3 r28	ЛЕКСОТАН тбл.3мг.х30	also in S1 r6; S7 item 26 writes "Лексотанил"	-
+P329	PG28	S4c	tbl3 r29	КСАНАКС тбл.0.5мг.х100	also in S1 r5 and S7 item 26	-
+P330	PG29	S4c	tbl3 r30	ТРИТИКО XR ТАБЛ. 150 или 300 МГ Х 30	-	-
+P331	PG29	S4c	tbl3 r31	ТРИТИКО АС ТАБЛ. 75МГ или 150 МГ Х 30	-	-
+P332	PG30	S4c	tbl3 r32	БРУФЕН РЕТАРД тбл.800мг.х30	-	-
+P333	PG30	S4c	tbl3 r33	ДОЛОРЕН тбл.400мг.х12	-	-
+P334	PG30	S4c	tbl3 r34	ИБУЛЕК сашет 400мг или 600 мг х10	-	-
+P335	PG30	S4c	tbl3 r35	ИБУПРОМ СПРИНТ МАКС капс.400мг.х20	-	-
+P336	PG30	S4c	tbl3 r36	ИБУПРОМ ФОРТЕ тбл.400мг.х12	-	-
+P337	PG30	S4c	tbl3 r37	ИБУПРОФЕН POLFA тбл.200мг.х20	-	-
+P338	PG30	S4c	tbl3 r38	ИБУРАПИД тбл.400мг.х10	-	-
+P339	PG30	S4c	tbl3 r39	КАФЕТИН МЕНСТРУАЛ тбл.200мг.х10	-	-
+P340	PG30	S4c	tbl3 r40	ЛЕКАДОЛ КОМПЛЕКС тбл.200/500мг.х10	combination; other ingredient not named	-
+P341	PG30	S4c	tbl3 r41	МЕТАФЕН МАКС тбл.200/500мг.х10	combination; other ingredient not named	-
+P342	PG30	S4c	tbl3 r42	МИГ-400 тбл.400мг.х10	-	-
+P343	PG30	S4c	tbl3 r43	НУРОФЕН ЕКСПРЕС меки капс.200мг или 400 мг х10	-	-
+P401	PG30	S4d	tbl4 r1	НУРОФЕН ФЕМИНА ФОРТЕ тбл.х12	no strength; substance cell blank in this image	-
+P402	PG30	S4d	tbl4 r2	ОКЛИС сашети 400мг.х20	substance cell blank in this image	-
+P403	PG30	S4d	tbl4 r3	НУРУЛИН ДУО тбл.500/200мг.х20	combination; substance cell blank; repository has "Нуролин Дуо"	verify image and register
+P404	PG30	S4d	tbl4 r4	ПАРАБОЛ МАКС капс.400мг.х10	substance cell blank; repository has "Параболин Макс"	verify image and register
+P405	PG30	S4d	tbl4 r5	ФЛЕКСИСТАД тбл.400мг.х20	substance cell blank in this image	-
+P406	PG31	S4d	tbl4 r6	ВИМОВО тбл.500/20мг.х30	combination; other ingredient not named	-
+P407	PG31	S4d	tbl4 r7	НАЛГЕЗИН тбл.275мг.х20	-	-
+P408	PG31	S4d	tbl4 r8	НАЛГЕЗИН ФОРТЕ тбл.550мг.х10	-	-
+P409	PG32	S4d	tbl4 r9	КОНТРОЛОК тбл.20мг или 40мг х14	-	-
+P410	PG32	S4d	tbl4 r10	НОЛПАЗА тбл.20мг или 40мг х14	-	-
+P411	PG32	S4d	tbl4 r11	ПАНРАЗОЛ тбл.20мг или 40мг х30	repository has "Панпразол"	-
+P412	PG32	S4d	tbl4 r12	ПУЛСЕТ тбл.20мг или 40мг х14	-	-
+P413	PG32	S4d	tbl4 r13	ПРАЗОЛИД тбл.20мг.х14	-	-
+P414	PG33	S4d	tbl4 r14	НАКЛОФЕН ДУО капс.75мг.х20	-	-
+P415	PG33	S4d	tbl4 r15	ДИКЛОФЕНАК-ЧАЙКАФАРМА тбл.50мг.х30	-	-
+P416	PG33	S4d	tbl4 r16	ДИКЛОФЕНАК ДУО капс.75мг.х30	-	-
+P417	PG33	S4d	tbl4 r17	ДИКЛОРАПИД капс.75мг.х50	-	-
+P418	PG33	S4d	tbl4 r18	ДИКЛОНЕВРОВИТ капс.х30	no strength; other ingredients not named	-
+P419	PG33	S4d	tbl4 r19	ДИКЛОПРАМ капс.75/20мг.х30	combination; other ingredient not named	-
+P420	PG33	S4d	tbl4 r20	ГЛИМБАКС спрей 0.148% 15мл.	spray; route not stated; if oromucosal, relevant to oral contamination (to verify)	-
+P421	PG33	S4d	tbl4 r21	ГЛИМБАКС сол.0.074% 200мл	solution; as P420	-
+P422	PG33	S4d	tbl4 r22	ГЕРОВИТ капс.х30	no strength; other ingredients not named	-
+P423	PG33	S4d	tbl4 r23	ВОЛТАРЕН суп.50мг.х10	suppository	-
+P424	PG33	S4d	tbl4 r24	ВОЛТАРЕН РЕТАРД тбл.100мг.х10	-	-
+P425	PG33	S4d	tbl4 r25	АЛМИРАЛ тбл.50мг.х20	-	-
+P426	PG33	S4d	tbl4 r26	АЛМИРАЛ амп.75мг.3мл.х5	injectable	-
+P427	PG34	S4d	tbl4 r27	хранителни добавки: екстракти от коноп под формата на масло или капсули	no products named; repository has English paraphrase	-
+P428	PG35	S4d	tbl4 r28	ГРИПЕКС МАХ тбл.500/30/15мг.х10	combination; x20 pack under pseudoephedrine (P101-P102)	-
+P429	PG35	S4d	tbl4 r29	ГРИПЕКС тбл.325/30/10мг.х12	combination; other ingredients not named; S1 lists Грипекс under pseudoephedrine	-
+P430	PG35	S4d	tbl4 r30	ГРИПЕКС ХОТ СИНУС сашет 650/60/20/4мг.х12	combination; four strengths	-
+P431	PG35	S4d	tbl4 r31	ДЕМЕФАН сироп 100мл	also in S1 (F021)	-
+P432	PG35	S4d	tbl4 r32	КАФЕТИН КОЛД тбл.х10	no strength; also under pseudoephedrine (P106; S1 fn3)	-
+P433	PG36	S4d	tbl4 r33	ДИМЕКС сироп 125 мл СОФАРМА	also in S1 fn4	-
+P434	PG36	S4d	tbl4 r34	Калмабен 50 mg	Latin units, mixed case as written; also in S1 r18	-
+P435	PG37	S4d	tbl4 r35	ВЕРАПАМИЛ СОФАРМА тбл.80мг.х50	-	-
+P436	PG37	S4d	tbl4 r36	ВЕРАПАМИЛ-ЧАЙКАФАРМА тбл.240мг.х20	-	-
+P437	PG37	S4d	tbl4 r37	ВЕРОГАЛИД ER тбл.240мг.х30	-	-
+P438	PG37	S4d	tbl4 r38	ИЗОПТИН SR тбл.120мг.х20	-	-
+P439	PG37	S4d	tbl4 r39	ИЗОПТИН SR тбл.240мг.х50	-	-
+P440	PG37	S4d	tbl4 r40	ТАРКА тбл.180мг/2мг.х28	combination; other ingredient not named	-
+P441	PG37	S4d	tbl4 r41	ТАРКА тбл.240мг/2мг.х28	combination; other ingredient not named	-
