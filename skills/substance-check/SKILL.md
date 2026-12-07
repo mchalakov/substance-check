@@ -15,6 +15,19 @@ This skill is an informational evidence-review workflow, not medical or legal ad
 4. Describe each relevant observation with its source, assay, sample matrix, and evidence limitations. Distinguish target detection, cross-reactivity, contamination and unexplained discrepancies. An unofficial report may identify a research question; its presence does not establish causality. A negative observation is limited to the tested conditions. Missing evidence is an unresolved gap, not a safety determination.
 5. Present a concise evidence summary including conflicting findings, unknowns, and relevant sources. For disputed screening results, explain the role of appropriate confirmatory laboratory testing. Medical treatment decisions belong with a qualified healthcare professional.
 
+## Default response format
+
+Use the user's language. Lead with the exact product name and one evidence-based attention label. These labels describe the available evidence, not the probability of a positive result or permission to drive:
+
+- WARNING / ПРЕДУПРЕЖДЕНИЕ: relevant direct evidence of interference or actual target detection; explain which and identify the applicable assay or matrix.
+- CAUTION / ВНИМАНИЕ: a specific unresolved signal, credible indirect evidence, or materially conflicting observations. State whether the signal is unverified, and distinguish other assays or direct product application from human oral-fluid testing.
+- UNKNOWN / НЕДОСТАТЪЧНО ДАННИ: insufficient relevant evidence to assess interference. Absence of reports does not establish safety.
+- NO INTERFERENCE OBSERVED / НЕ Е УСТАНОВЕНА РЕАКТИВНОСТ: applicable negative experimental observations under stated conditions, not a general safety guarantee. Disclose any unresolved conflicting findings.
+
+Default to 100–150 words or fewer: label, one or two sentence conclusion, up to three short reasons, evidence strength and key uncertainty, and direct source links. Keep essential qualifiers even when brevity is requested. Avoid a SAFE label, numeric risk estimates without supporting data, or color alone as the indicator. Offer a detailed ingredient-by-ingredient review only if requested. Research depth remains unchanged.
+
+For example, the unresolved Red Bull signal may warrant CAUTION if supported by the reviewed evidence, while clearly stating that direct application of a drink to another assay does not establish interference after consumption with DrugTest 5000. Do not assign a status merely because an example uses it; assess the evidence for the actual product and assay.
+
 ## Reference versions
 
 The public repository is https://github.com/mchalakov/substance-check. When network access and user authorization permit, the current evidence snapshot may be consulted and its revision or access date reported. Local snapshots may be older. Changes to installed instructions use the host's normal update mechanism; this skill does not execute remote code or modify itself.
