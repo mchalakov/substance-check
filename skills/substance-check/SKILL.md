@@ -7,13 +7,16 @@ description: Research evidence about unexpected positive roadside drug screens a
 
 This skill is an informational evidence-review workflow, not medical or legal advice. It is intended for understanding test limitations and investigating possible interference. It does not provide evasion or manipulation methods, predictions of a negative test, or clearance to drive.
 
-## Research workflow
+## Research workflow — database first
 
-1. Identify the exact product, formulation and ingredients from a reliable label or product information. Brand examples in the reference data are historical, not definitive formulation records.
-2. Consult [substance-index.tsv](references/substance-index.tsv), [sources.md](references/sources.md), and [signal-register.md](references/signal-register.md). For food, drink and personal-care products also consult [food-and-beverages.tsv](references/food-and-beverages.tsv) and [independent-studies.md](references/independent-studies.md). For Bulgarian context see [bulgarian-evidence.md](references/bulgarian-evidence.md).
-3. Review the original sources and relevant independent literature when available. Search both Bulgarian and English names, including metabolites and alternative spellings. Distinguish oral fluid, urine, blood, direct application to a test and other experimental settings.
-4. Describe each relevant observation with its source, assay, sample matrix, and evidence limitations. Distinguish target detection, cross-reactivity, contamination and unexplained discrepancies. An unofficial report may identify a research question; its presence does not establish causality. A negative observation is limited to the tested conditions. Missing evidence is an unresolved gap, not a safety determination.
-5. Present a concise evidence summary including conflicting findings, unknowns, and relevant sources. For disputed screening results, explain the role of appropriate confirmatory laboratory testing. Medical treatment decisions belong with a qualified healthcare professional.
+The bundled references are a dated evidence snapshot, not an exhaustive or continuously validated safety list. For routine informational lookups, search the local files first rather than repeating a broad web literature review.
+
+1. Identify the queried ingredient or exact product variant. For brand names, use [substance-index.tsv](references/substance-index.tsv) and [independent-product-rows.tsv](references/independent-product-rows.tsv), including Bulgarian and English spellings and aliases. Product rows are historical source listings, not proof of current composition. If composition is material and uncertain, verify the exact formulation using a current official label, leaflet, or medicines register; alternatively ask for the package ingredients.
+2. Retrieve matching observations from [independent-extraction.tsv](references/independent-extraction.tsv), [substance-index.tsv](references/substance-index.tsv) and [signal-register.md](references/signal-register.md). For foods, beverages and oral products use [food-and-beverages.tsv](references/food-and-beverages.tsv) and [independent-studies.md](references/independent-studies.md). Use [sources.md](references/sources.md) and [independent-extraction-guide.md](references/independent-extraction-guide.md) for provenance, source links and review limitations.
+3. For a known substance or clearly identified formulation, if the existing records adequately answer the informational question, summarize the relevant observations and cite the original source links, identifying the evidence snapshot and its limitations. Reuse previously checked source details rather than reopening every cited page. Do not describe a source as freshly checked unless it actually was.
+4. Use targeted external verification when the records are missing, ambiguous, materially inconsistent, outdated for the question, or insufficient for a reliable answer; when the current formulation, assay edition, law or recent research matters; or when the user requests fresh or detailed research. A single authoritative source may resolve a narrow uncertainty. Expand the search if needed for accuracy; no fixed search limit applies. A known conflict that is adequately explained in the records does not itself require redoing an entire literature review. Respect the host's applicable verification and safety requirements.
+5. Distinguish oral fluid, urine, blood, direct product application and experimental conditions. Distinguish target detection, cross-reactivity, contamination and unexplained discrepancies. An unofficial report may identify a research question, not establish causality. Negative observations apply to their tested conditions. Missing evidence is an unresolved gap, not a safety determination.
+6. Present the concise evidence summary, including relevant contradictions, unknowns and sources. For disputed screening results explain appropriate confirmatory laboratory testing. Medical treatment decisions belong with a qualified healthcare professional.
 
 ## Default response format
 
@@ -24,7 +27,7 @@ Use the user's language. Lead with the exact product name and one evidence-based
 - UNKNOWN / НЕДОСТАТЪЧНО ДАННИ: insufficient relevant evidence to assess interference. Absence of reports does not establish safety.
 - NO INTERFERENCE OBSERVED / НЕ Е УСТАНОВЕНА РЕАКТИВНОСТ: applicable negative experimental observations under stated conditions, not a general safety guarantee. Disclose any unresolved conflicting findings.
 
-Default to 100–150 words or fewer: label, one or two sentence conclusion, up to three short reasons, evidence strength and key uncertainty, and direct source links. Keep essential qualifiers even when brevity is requested. Avoid a SAFE label, numeric risk estimates without supporting data, or color alone as the indicator. Offer a detailed ingredient-by-ingredient review only if requested. Research depth remains unchanged.
+Default to 100–150 words or fewer: label, one or two sentence conclusion, up to three short reasons, evidence strength and key uncertainty, and direct source links. Keep essential qualifiers even when brevity is requested. Avoid a SAFE label, numeric risk estimates without supporting data, or color alone as the indicator. Offer a detailed ingredient-by-ingredient review only if requested. Research depth is proportionate to the evidence gap and the user's question.
 
 For example, the unresolved Red Bull signal may warrant CAUTION if supported by the reviewed evidence, while clearly stating that direct application of a drink to another assay does not establish interference after consumption with DrugTest 5000. Do not assign a status merely because an example uses it; assess the evidence for the actual product and assay.
 
@@ -34,7 +37,7 @@ The [independent extraction guide](references/independent-extraction-guide.md) d
 
 ## Reference versions
 
-The public repository is https://github.com/mchalakov/substance-check. When network access and user authorization permit, the current evidence snapshot may be consulted and its revision or access date reported. Local snapshots may be older. Changes to installed instructions use the host's normal update mechanism; this skill does not execute remote code or modify itself.
+The public repository is https://github.com/mchalakov/substance-check. Use the bundled snapshot by default and identify its date or revision where available. Consult the current repository when an update is relevant, the local data is missing, or the user requests it; report which version was actually used. Do not imply that a bundled snapshot is current without checking. Changes to installed instructions use the host's normal update mechanism; this skill does not execute remote code or modify itself.
 
 ## Scope
 
