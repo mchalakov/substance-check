@@ -31,6 +31,39 @@ Default to 100–150 words or fewer: label, one or two sentence conclusion, up t
 
 For example, the unresolved Red Bull signal may warrant CAUTION if supported by the reviewed evidence, while clearly stating that direct application of a drink to another assay does not establish interference after consumption with DrugTest 5000. Do not assign a status merely because an example uses it; assess the evidence for the actual product and assay.
 
+## Response formatting & visual hierarchy
+
+Treat routine lookups as compact product-reference cards, not research articles. Use the user's language. Keep the evidence classification rules above unchanged.
+
+### Status presentation
+
+Display one prominent evidence status immediately below the product heading. Use a native colored status badge if supported by the host; otherwise use these portable Markdown equivalents with bold, localized labels:
+
+- 🔴 **WARNING** — documented relevant interference or target detection.
+- 🟠 **CAUTION** — indirect, conflicting, or unconfirmed evidence.
+- ⚪ **UNKNOWN** — insufficient relevant evidence.
+- 🟢 **NO INTERFERENCE OBSERVED** — applicable negative experimental observations under specified conditions.
+
+For Bulgarian, use ПРЕДУПРЕЖДЕНИЕ, ВНИМАНИЕ, НЕДОСТАТЪЧНО ДАННИ, and НЕ Е УСТАНОВЕНА РЕАКТИВНОСТ respectively. Colors indicate the evidence classification, not the probability of a positive test or clearance to drive. Never use color alone or a SAFE label.
+
+### Default layout
+
+Render the following sections in order, omitting inapplicable sections:
+
+1. A level-two heading with exact product name and verified strength.
+2. One prominent status, using the native badge or colored Markdown fallback.
+3. A direct conclusion in one or two short sentences, with the key ingredient and assay in bold where applicable.
+4. A compact Markdown table for multi-ingredient products when it improves clarity. Use the columns Ingredient | Amount | Observed interference (localized). Include verified amounts only; omit the amount column if not verified. Use concise textual observations such as "Observed (laboratory)", "Not observed under tested conditions", or "No relevant data". A routine table can cover the relevant active ingredients; reserve exhaustive excipient reviews for explicit requests. For single ingredients or evidence that does not fit a table, use concise prose instead.
+5. Affected screening channels, when applicable, clearly distinguishing manufacturer observations from indirect or unconfirmed reports. Do not list unaffected or speculative channels as confirmed.
+6. **Evidence quality:** distinguish the strength of analytical evidence from evidence after real-world therapeutic use. State the essential limitation in a short sentence; never treat an ingredient observation as evidence for the entire product without supporting data.
+7. **Sources:** compact clickable original-source links, with table/page or study identifiers when useful. Do not fabricate citations or imply fresh verification when relying on the bundled snapshot.
+
+Use short paragraphs, bold emphasis, whitespace and standard Markdown. Avoid repeated headings, redundant explanations, generic introductions, unrelated personal remarks and closing filler. Aim for 100–150 words or fewer for routine lookups while retaining essential qualifications. Do not omit important uncertainty to meet the word target.
+
+### Cross-platform compatibility
+
+Do not depend on proprietary UI markup, HTML, CSS, or ANSI terminal color codes. If the interface does not support colored badges, use the exact colored-circle Markdown fallback above; do not silently replace it with an unstyled paragraph. On interfaces without table rendering, use compact ingredient lines. Native visual components are optional enhancements; plain Markdown must remain fully readable.
+
 ## Independent evidence extraction
 
 The [independent extraction guide](references/independent-extraction-guide.md) describes the source mapping and review status for [independent-extraction.tsv](references/independent-extraction.tsv) and [independent-product-rows.tsv](references/independent-product-rows.tsv). Consult these alongside the original index for substance and brand lookups. The Dräger 2022 kit observations are text-verified against T1/T2 and sections 6 and 7.1, with visual verification pending. Other reviewer classifications, proposed corrections and secondary claims require their stated source checks. Overlapping records are not independent corroboration. Prefer the actual manufacturer's document for claims about its own assay, and distinguish source spelling from current verified product composition. Preserve the concise default response and optional procedure guidance.
