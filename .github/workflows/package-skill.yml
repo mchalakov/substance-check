@@ -1,0 +1,99 @@
+name: Package Substance Check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: substance-check-public-release
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Package and validate skill
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib
+          import re
+          import shutil
+          import zipfile
+          from pathlib import Path
+
+          root = Path("skills/substance-check")
+          manifest = root / "SKILL.md"
+          assert manifest.is_file(), "Missing SKILL.md"
+          frontmatter = manifest.read_text(encoding="utf-8").split("---", 2)
+          assert len(frontmatter) == 3 and not frontmatter[0].strip()
+          assert re.search(r"^name:\s*substance-check\s*$", frontmatter[1], re.M)
+          assert re.search(r"^description:\s*\S", frontmatter[1], re.M)
+          files = sorted(p for p in root.rglob("*") if p.is_file())
+          assert not any(p.is_symlink() for p in root.rglob("*"))
+          # The current skill contains only its instructions and public text data.
+          assert all(p == manifest or (
+              p.relative_to(root).parts[0] == "references"
+              and p.suffix in {".md", ".tsv"}
+          ) for p in files), "Review unexpected package contents"
+          required = {
+              "substance-index.tsv", "independent-extraction.tsv",
+              "independent-product-rows.tsv", "food-and-beverages.tsv",
+              "sources.md", "signal-register.md", "test-procedure.md",
+          }
+          assert all((root / "references" / f).is_file() for f in required)
+          out = Path("dist")
+          out.mkdir(exist_ok=True)
+          bundle = out / "substance-check.skill"
+          with zipfile.ZipFile(bundle, "w", compression=zipfile.ZIP_DEFLATED) as z:
+              for p in files:
+                  z.write(p, p.relative_to(root.parent).as_posix())
+          with zipfile.ZipFile(bundle) as z:
+              assert z.testzip() is None
+              assert set(z.namelist()) == {
+                  p.relative_to(root.parent).as_posix() for p in files
+              }
+              assert z.read("substance-check/SKILL.md") == manifest.read_bytes()
+          shutil.copyfile(bundle, out / "substance-check.zip")
+          names = ["substance-check.skill", "substance-check.zip"]
+          (out / "SHA256SUMS.txt").write_text(
+              "".join(f"{hashlib.sha256((out / n).read_bytes()).hexdigest()}  {n}\n" for n in names),
+              encoding="utf-8",
+          )
+          print(f"Packaged and validated {len(files)} files")
+          PY
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+
+      - name: Publish public release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          current="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)"
+          if [[ "$current" != "$GITHUB_SHA" ]]; then
+            echo "A newer main commit exists; skipping stale release."
+            exit 0
+          fi
+          tag="skill-${GITHUB_SHA:0:12}"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists for this commit."
+            gh release view "$tag" --repo "$GITHUB_REPOSITORY"
+            exit 0
+          fi
+          gh release create "$tag" \
+            dist/substance-check.skill dist/substance-check.zip dist/SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Substance Check — ${GITHUB_SHA:0:12}" \
+            --notes "Packaged Agent Skill and bundled evidence snapshot from commit $GITHUB_SHA. The .skill and .zip assets have identical contents. Review the source and its evidence limitations before use."
