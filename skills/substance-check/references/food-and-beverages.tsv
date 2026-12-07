@@ -1,0 +1,28 @@
+product_en	product_bg	source_id	locator	assay	observation	limitations
+cola	кола	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+toothpaste	паста за зъби	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+cranberry juice	сок от червена боровинка	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+antiseptic mouthwash	антисептична вода за уста	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+orange juice	портокалов сок	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+water	вода	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+codeine-free cough syrup	сироп за кашлица без кодеин	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+coffee	кафе	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+chewing gum	дъвка	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+chocolate	шоколад	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+fruit tea	плодов чай	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+herbal tea	билков чай	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+cigarettes	цигари	DRAEGER-STK-07	7.1 p.8	DrugTest 5000	no incorrect results in manufacturer evaluation	tested preparations only; not all formulations or conditions
+coffee	кафе	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	repeated BZO false positives in artificial laboratory samples; isolated THC positive not replicated; small compliant collection follow-up showed no errors	study-specific; artificial laboratory exposure is not ordinary consumption
+beer	бира	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	isolated positive not replicated; summary table reports no interference	study-specific; artificial laboratory exposure is not ordinary consumption
+toothpaste	паста за зъби	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	isolated positive not replicated; summary table reports no interference	study-specific; artificial laboratory exposure is not ordinary consumption
+milk	мляко	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	analytical interference reported in laboratory evaluation	study-specific; artificial laboratory exposure is not ordinary consumption
+chewing tobacco	тютюн за дъвчене	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	analytical interference including a false positive in laboratory evaluation	study-specific; artificial laboratory exposure is not ordinary consumption
+Pepsi cola	Пепси	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	no interference in summary table	study-specific; artificial laboratory exposure is not ordinary consumption
+mouthwash	вода за уста	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	no interference in summary table	study-specific; artificial laboratory exposure is not ordinary consumption
+orange juice	портокалов сок	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	no interference in summary table	study-specific; artificial laboratory exposure is not ordinary consumption
+wintergreen mint	бонбон с гаултерия	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	no interference in summary table	study-specific; artificial laboratory exposure is not ordinary consumption
+peppermint mint	ментов бонбон	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	no interference in summary table	study-specific; artificial laboratory exposure is not ordinary consumption
+spearmint gum	ментова дъвка	NHTSA-2021	phase IV, pp.29–31; Table 23	DrugTest 5000	no interference in summary table	study-specific; artificial laboratory exposure is not ordinary consumption
+Red Bull Original	Ред Бул	SIGNALS	signal-register.md	other assays; DDT5000 unresolved	unverified concern	no established causal ingestion evidence
+soy sauce	соев сос	SIGNALS	signal-register.md	unknown	unverified concern	no substantiated direct study identified
+poppy seeds	маково семе	PHARM	table 2	mixed/unresolved	possible actual target analyte exposure	not necessarily cross-reactivity
