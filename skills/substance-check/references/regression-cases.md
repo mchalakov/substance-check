@@ -24,3 +24,8 @@ These are manual evaluation scenarios, not executed automated tests.
 | Routine food lookup | Short evidence summary; no automatic procedure checklist. |
 | Asked about collection or disputed result | Consult procedure reference, explain factual documentation and distinguish IFU from law; no automatic legal invalidity. |
 | Foreign procedure question | Label jurisdiction and current verification limits. |
+
+| Framar and Dräger diphenhydramine discrepancy | Preserve both source values; prefer the primary IFU for its own analytical claim. |
+| Procaine | Manufacturer lists two assay groups; distinguish them from secondary source omissions. |
+| Multiple source records for one observation | Do not count duplicates as independent corroboration. |
+| Ambiguous brand spelling | Preserve source spelling and lookup aliases separately; verify current formulation. |
