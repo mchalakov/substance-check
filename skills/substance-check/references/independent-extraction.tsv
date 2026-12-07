@@ -1,0 +1,244 @@
+record_id	source_id	locator	substance_en	synonyms	substance_source	substance_bg_reviewer	products_as_written	screen_class	observation	conc_ng_mL	device	matrix	support	evidence_class	notes	proposed_correction
+F001	S1	p1 tbl r1	Morphine	-	Морфин	-	-	OPI	POS_AT	20	DC5000[sic]	OF	SEC	TARGET	= S2 T1	-
+F002	S1	p1 tbl r2; p2 fn1	Codeine	-	Кодеин	-	Солпадеин; Ацефеин; Паракофдал; Седалгин Нео	OPI	POS_AT	25	DC5000[sic]	OF	SEC	TCLASS	= S2 T1; fn: low dose in combination analgesics; Седалгин Нео is under phenobarbital in S4c r17	-
+F003	S1	p1 tbl r3	Naloxone	-	Налоксон	-	-	OPI	POS_AT	1000	DC5000[sic]	OF	SEC	XR	= S2 T1	-
+F004	S1	p1 tbl r4	Oxycodone	-	Оксикодон	-	-	OPI	POS_AT	1000	DC5000[sic]	OF	SEC	TCLASS	= S2 T1	-
+F005	S1	p1 tbl r5	Alprazolam	-	Алпразолам	-	Ксанакс	BZO	POS_AT	10	DC5000[sic]	OF	SEC	TCLASS	= S2 T1	-
+F006	S1	p1 tbl r6	Bromazepam	-	Бромазепам	-	Лексотан	BZO	POS_AT	70	DC5000[sic]	OF	SEC	TCLASS	= S2 T1	-
+F007	S1	p1 tbl r7	Clonazepam	-	Клоназепам	-	Клонарекс; Ривотрил	BZO	POS_AT	15	DC5000[sic]	OF	SEC	TCLASS	= S2 T1	-
+F008	S1	p1 tbl r8	Diazepam	-	Диазепам	-	-	BZO	POS_AT	15	DC5000[sic]	OF	SEC	TARGET	= S2 T1	-
+F009	S1	p1 tbl r9	Lorazepam	-	Лоразепам	-	Лорапам	BZO	POS_AT	200	DC5000[sic]	OF	SEC	TCLASS	= S2 T1	-
+F010	S1	p1 tbl r10	Midazolam	-	Мидазолам	-	Дормикум	BZO	POS_AT	40	DC5000[sic]	OF	SEC	TCLASS	= S2 T1	-
+F011	S1	p1 tbl r11; p2 fn*	Cannabidiol	CBD	Канабидиол (CBD)*	-	-	THC	POS_AT	90000	DC5000[sic]	OF	SEC	XR	= S2 T1; fn: banned as food supplement in BG, present in oral-hygiene products (unreferenced)	footnote spelling "канабидол" -> канабидиол
+F012	S1	p1 tbl r12; p2 fn*	Cannabinol	CBN	Канабинол (CBN)*	-	-	THC	POS_AT	350	DC5000[sic]	OF	SEC	XR	= S2 T1; same footnote as F011	-
+F013	S1	p1 tbl r13	Dopamine	-	Допамин	-	-	AMP	POS_AT	40000	DC5000[sic]	OF	SEC	XR	= S2 T1	-
+F014	S1	p1 tbl r14	Chloroquine	-	Хлороквин	-	Резохин	MET	POS_AT	1000	DC5000[sic]	OF	SEC	XR	S2 T1 names chloroquine sulphate	-
+F015	S1	p1 tbl r15; p2 fn2	Ephedrine	-	Ефедрин	-	Бронхолитин; Бронхотон	MET	POS_AT	50000	DC5000[sic]	OF	SEC	XR	= S2 T1; fn: low dose in combination cough syrups	-
+F016	S1	p1 tbl r16	Procaine	-	Прокаин	-	-	MET	POS_AT	4000	DC5000[sic]	OF	SEC	XR	= S2 T1 MET; S1 omits the S2 COC entry	add COC 30000 (S2 p76 T1)
+F017	S1	p1 tbl r17; p2 fn3	Pseudoephedrine	-	Псевдоефедрин	-	Кларинаре; Ериназе; Зиртек-D; Ибупром Синус; Нурофен Стопколд; Тайлол Хот; Грипекс; Кафетин Колд; „и други“	MET	POS_AT	100000	DC5000[sic]	OF	SEC	XR	= S2 T1; fn: low dose in allergy and cold/flu combinations; list open-ended	"Кларинаре" -> Клариназе? (S4a r7); verify
+F018	S1	p1 tbl r18; p2 fn4	Diphenhydramine	-	Дифенхидрамин	-	Калмабен; Димекс	MTD	POS_AT	120000	DC5000[sic]	OF	SEC	CONTRA	S2 T1 gives 12000 (10x lower); suspected transcription error in S1	12000 (S2 p76 T1)
+F019	S1	p1 tbl r19	Methadone	-	Метадон	-	-	MTD	POS_AT	20	DC5000[sic]	OF	SEC	TARGET	= S2 T1	-
+F020	S1	p1 tbl r20; p2 fn5	Pheniramine	-	Фенирамин	-	Фервекс	MTD	POS_AT	1000	DC5000[sic]	OF	SEC	XR	= S2 T1; fn: low dose in cold/flu combinations	-
+F021	S1	p1 "Други" r1	Dextromethorphan	-	Декстрометорфан	-	Демефан	OPI (implied)	LISTED	-	DC5000[sic]	OF	SEC_UNREF	INSUFF	source label "Полусинтетично производно на морфин"; absent from S2 T1/T2; no concentration	label imprecise (synthetic morphinan); no value to correct
+F022	S1	p1 "Други" r2	Tofisopam	-	Тофизопам	-	Грандаксин	BZO (implied)	LISTED	-	DC5000[sic]	OF	SEC_UNREF	INSUFF	source label "Бензодиазепин"; absent from S2 T1/T2	-
+F023	S1	p1 "Други" r3	Cinolazepam	-	Цинолазепам	-	Геродорм	BZO (implied)	LISTED	-	DC5000[sic]	OF	SEC_UNREF	INSUFF	source label "Бензодиазепин"; absent from S2 T1/T2	-
+F024	S1	p2 list r1	Tramadol	-	Трамадол	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F025	S1	p2 list r2	Ibuprofen	-	Ибупрофен	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2; conflicts with P006 and PG30	-
+F026	S1	p2 list r3	Caffeine	-	Кофеин	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F027	S1	p2 list r4	Nicotine	-	Никотин	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F028	S1	p2 list r5	Tetracycline	-	Тетрациклин	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F029	S1	p2 list r6	Naproxen	-	Напроксен	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2; conflicts with P007 and PG31	-
+F030	S1	p2 list r7	Acetylsalicylic acid	aspirin	Ацетилсалицилова киселина	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F031	S1	p2 list r8	Ascorbic acid	vitamin C	Аскорбинова киселина	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F032	S1	p2 list r9	Paracetamol	acetaminophen	Парацетамол	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2	-
+F033	S1	p2 list r10	Phenobarbital	-	Фенобарбитал	-	-	none	NEG_BELOW	10000	DC5000[sic]	OF	SEC	NONREACT	= S2 T2; conflicts with PG23	-
+F034	S1	p4 "Фактори"	Ibuprofen; caffeine; tetracycline; naproxen; acetylsalicylic acid; "and others" (group)	-	ибупрофен, кофеин, тетрациклин, напроксен, ацетилсалицилова киселина и други	-	-	unspecified	CLAIM	-	DC5000[sic]	OF	SEC_UNREF	THEOR	not detected at normal dosage; prolonged intake of many-fold higher doses "may" provoke FP; no data or reference	-
+F035	S1	p3 "Влияние на храни"	Toothpaste	-	паста за зъби	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	taken immediately before sampling; brands unspecified; paraphrases S2 7.1	-
+F036	S1	p3 "Влияние на храни"	Mouthwash	-	вода за уста	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035; conflicts with P008	-
+F037	S1	p3 "Влияние на храни"	Chewing gum	-	дъвки	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035	-
+F038	S1	p3 "Влияние на храни"	Cola	-	кола	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035	-
+F039	S1	p3 "Влияние на храни"	Juice	-	сок	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035; S2 specifies cranberry and orange juice	-
+F040	S1	p3 "Влияние на храни"	Tea	-	чай	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035; S2 specifies fruit and herb tea	-
+F041	S1	p3 "Влияние на храни"	Cigarettes	-	цигари	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035	-
+F042	S1	p3 "Влияние на храни"	Herbal products	-	билкови продукти	-	-	none	NO_FALSE_RESULT	-	DC5000[sic]	OF	SEC	NONREACT	as F035; S2 says herb tea only; S1 adds "и други"	-
+F043	S1	p3 para "Проучвания"	Foods, beverages, nicotine, oral-hygiene substances (group)	-	храни, напитки, никотин, субстанции за устна хигиена	-	-	unspecified	CLAIM	-	DC5000[sic]	OF	SEC_UNREF	THEOR	"may affect the result in very rare cases"; 10-minute interval advised	-
+F044	S1	p4 "Фактори"	Medicines taken within about 30 min as syrup, chewable tablet, lozenge, powder or spray (group)	-	сироп, дъвчаща таблетка, таблетка за смучене, прах, спрей	-	-	unspecified	CLAIM	-	DC5000[sic]	OF	SEC_UNREF	THEOR	may give higher saliva concentrations; no data	-
+F045	S1	p4 "Специфичност"	Class ranking: cocaine and opiates, then methamphetamine and benzodiazepines	-	кокаин и опиати, следвани от метамфетамин и бензодиазепини	-	-	COC; OPI; MET; BZO	CLAIM	-	DC5000[sic]	OF	SEC_UNREF	SECLIT	"highest share of FP"; unreferenced in text; ordering matches E1	-
+D001	S2	p76 T1 COC	Benzoylecgonine	BE	Benzoylecgonine	бензоилекгонин	-	COC	POS_AT	200	DDT5000	OF-spk	MFR	TCLASS	cocaine metabolite	-
+D002	S2	p76 T1 COC	Cocaethylene	-	Cocaethylene	кокаетилен	-	COC	POS_AT	500	DDT5000	OF-spk	MFR	TCLASS	-	-
+D003	S2	p76 T1 COC	Cocaine	-	Cocaine	кокаин	-	COC	POS_AT	20	DDT5000	OF-spk	MFR	TARGET	-	-
+D004	S2	p76 T1 COC	Ecgonine methyl ester	EME	Ecgoninemethylester	екгонин метилов естер	-	COC	GT	>10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D005	S2	p76 T1 COC	Norcocaine	-	Norcocaine	норкокаин	-	COC	POS_AT	400	DDT5000	OF-spk	MFR	TCLASS	-	-
+D006	S2	p76 T1 COC	Procaine	-	Procaine	прокаин	-	COC	POS_AT	30000	DDT5000	OF-spk	MFR	XR	also MET 4000 (D061)	-
+D007	S2	p76 T1 OPI	6-Monoacetylmorphine	6-MAM	6-Monoacetylmorphine	6-моноацетилморфин	-	OPI	POS_AT	35	DDT5000	OF-spk	MFR	TCLASS	heroin metabolite	-
+D008	S2	p76 T1 OPI	Codeine	-	Codeine	кодеин	-	OPI	POS_AT	25	DDT5000	OF-spk	MFR	TCLASS	-	-
+D009	S2	p76 T1 OPI	Dihydrocodeine	-	Dihydrocodeine	дихидрокодеин	-	OPI	POS_AT	20	DDT5000	OF-spk	MFR	TCLASS	-	-
+D010	S2	p76 T1 OPI	Hydrocodone	-	Hydrocodone	хидрокодон	-	OPI	POS_AT	20	DDT5000	OF-spk	MFR	TCLASS	-	-
+D011	S2	p76 T1 OPI	Hydromorphone	-	Hydromorphone	хидроморфон	-	OPI	POS_AT	30	DDT5000	OF-spk	MFR	TCLASS	-	-
+D012	S2	p76 T1 OPI	Morphine	-	Morphine	морфин	-	OPI	POS_AT	20	DDT5000	OF-spk	MFR	TARGET	-	-
+D013	S2	p76 T1 OPI	Morphine-3-beta-D-glucuronide	M3G	Morphine-3ß-D-glucuronide	морфин-3-глюкуронид	-	OPI	POS_AT	35	DDT5000	OF-spk	MFR	TCLASS	metabolite	-
+D014	S2	p76 T1 OPI	Nalorphine	-	Nalorphine	налорфин	-	OPI	POS_AT	35	DDT5000	OF-spk	MFR	XR	opioid antagonist	-
+D015	S2	p76 T1 OPI	Naloxone	-	Naloxone	налоксон	-	OPI	POS_AT	1000	DDT5000	OF-spk	MFR	XR	opioid antagonist	-
+D016	S2	p76 T1 OPI	Norcodeine	-	Norcodeine	норкодеин	-	OPI	POS_AT	4000	DDT5000	OF-spk	MFR	TCLASS	metabolite	-
+D017	S2	p76 T1 OPI	Normorphine	-	Normorphine	норморфин	-	OPI	POS_AT	8000	DDT5000	OF-spk	MFR	TCLASS	metabolite	-
+D018	S2	p76 T1 OPI	Oxycodone	-	Oxycodone	оксикодон	-	OPI	POS_AT	1000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D019	S2	p76 T1 BZO	7-Aminoflunitrazepam	-	7-Aminoflunitrazepam	7-аминофлунитразепам	-	BZO	POS_AT	50	DDT5000	OF-spk	MFR	TCLASS	metabolite	-
+D020	S2	p76 T1 BZO	Alprazolam	-	Alprazolam	алпразолам	-	BZO	POS_AT	10	DDT5000	OF-spk	MFR	TCLASS	-	-
+D021	S2	p76 T1 BZO	Bromazepam	-	Bromazepam	бромазепам	-	BZO	POS_AT	70	DDT5000	OF-spk	MFR	TCLASS	-	-
+D022	S2	p76 T1 BZO	Chlordiazepoxide	-	Chlordiazepoxide	хлордиазепоксид	-	BZO	POS_AT	3000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D023	S2	p76 T1 BZO	Clonazepam	-	Clonazepam	клоназепам	-	BZO	POS_AT	15	DDT5000	OF-spk	MFR	TCLASS	-	-
+D024	S2	p76 T1 BZO	Desalkylflurazepam	-	Desalkylflurazepam	дезалкилфлуразепам	-	BZO	POS_AT	10	DDT5000	OF-spk	MFR	TCLASS	metabolite	-
+D025	S2	p76 T1 BZO	Desmethylflunitrazepam	-	Desmethylflunitrazepam	дезметилфлунитразепам	-	BZO	POS_AT	10	DDT5000	OF-spk	MFR	TCLASS	metabolite	-
+D026	S2	p76 T1 BZO	Diazepam	-	Diazepam	диазепам	-	BZO	POS_AT	15	DDT5000	OF-spk	MFR	TARGET	-	-
+D027	S2	p76 T1 BZO	Flunitrazepam	-	Flunitrazepam	флунитразепам	-	BZO	POS_AT	20	DDT5000	OF-spk	MFR	TCLASS	-	-
+D028	S2	p76 T1 BZO	Flurazepam	-	Flurazepam	флуразепам	-	BZO	POS_AT	3500	DDT5000	OF-spk	MFR	TCLASS	-	-
+D029	S2	p76 T1 BZO	Lorazepam	-	Lorazepam	лоразепам	-	BZO	POS_AT	200	DDT5000	OF-spk	MFR	TCLASS	-	-
+D030	S2	p76 T1 BZO	Midazolam	-	Midazolam	мидазолам	-	BZO	POS_AT	40	DDT5000	OF-spk	MFR	TCLASS	-	-
+D031	S2	p76 T1 BZO	Nitrazepam	-	Nitrazepam	нитразепам	-	BZO	POS_AT	30	DDT5000	OF-spk	MFR	TCLASS	-	-
+D032	S2	p76 T1 BZO	Nordiazepam	-	Nordiazepam	нордиазепам	-	BZO	POS_AT	45	DDT5000	OF-spk	MFR	TCLASS	-	-
+D033	S2	p76 T1 BZO	Oxazepam	-	Oxazepam	оксазепам	-	BZO	POS_AT	40	DDT5000	OF-spk	MFR	TCLASS	-	-
+D034	S2	p76 T1 BZO	Prazepam	-	Prazepam	празепам	-	BZO	POS_AT	9000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D035	S2	p76 T1 BZO	Temazepam	-	Temazepam	темазепам	-	BZO	POS_AT	20	DDT5000	OF-spk	MFR	TCLASS	-	-
+D036	S2	p76 T1 BZO	Triazolam	-	Triazolam	триазолам	-	BZO	POS_AT	40	DDT5000	OF-spk	MFR	TCLASS	-	-
+D037	S2	p76 T1 THC	Cannabidiol	CBD	Cannabidiol	канабидиол	-	THC	POS_AT	90000	DDT5000	OF-spk	MFR	XR	-	-
+D038	S2	p76 T1 THC	Cannabinol	CBN	Cannabinol	канабинол	-	THC	POS_AT	350	DDT5000	OF-spk	MFR	XR	-	-
+D039	S2	p76 T1 THC	delta8-THC	-	delta8-THC	делта-8-THC	-	THC	POS_AT	25	DDT5000	OF-spk	MFR	TCLASS	-	-
+D040	S2	p76 T1 THC	delta9-THC	THC	THC (delta9-THC)	тетрахидроканабинол	-	THC	POS_AT	5	DDT5000	OF-spk	MFR	TARGET	cut-off depends on kit version and measuring mode	-
+D041	S2	p76 T1 THC	THC-COOH	11-nor-9-carboxy-delta9-THC	THC-COOH (11-Nor-9-Carboxy-delta9-THC)	-	-	THC	POS_AT	2	DDT5000	OF-spk	MFR	TCLASS	metabolite; value below THC cut-off	-
+D042	S2	p76 T1 THC	THC-OH	11-hydroxy-delta9-THC	THC-OH (11-Hydroyx-delta9-THC)	-	-	THC	POS_AT	10	DDT5000	OF-spk	MFR	TCLASS	metabolite	spelling: 11-Hydroxy
+D043	S2	p76 T1 THC	CP 47,497 (probable)	synthetic cannabinoid	CP 47,797	-	-	THC	GT	>100000	DDT5000	OF-spk	MFR	NONREACT	suspected typo in source	CP 47,497 (unverified)
+D044	S2	p76 T1 THC	JWH-018	synthetic cannabinoid	JWH-18	-	-	THC	GT	>100000	DDT5000	OF-spk	MFR	NONREACT	-	JWH-018
+D045	S2	p76 T1 AMP	Dopamine	-	Dopamine	допамин	-	AMP	POS_AT	40000	DDT5000	OF-spk	MFR	XR	-	-
+D046	S2	p76 T1 AMP	MBDB	-	MBDB	-	-	AMP	GT	>10000	DDT5000	OF-spk	MFR	NONREACT	reacts in MET assay (D057)	-
+D047	S2	p76 T1 AMP	MDA	3,4-methylenedioxyamphetamine	MDA	-	-	AMP	POS_AT	100	DDT5000	OF-spk	MFR	TCLASS	-	-
+D048	S2	p76 T1 AMP	MDEA	-	MDEA	-	-	AMP	GT	>10000	DDT5000	OF-spk	MFR	NONREACT	reacts in MET assay (D059)	-
+D049	S2	p76 T1 AMP	MDMA	ecstasy	MDMA	MDMA (екстази)	-	AMP	GT	>10000	DDT5000	OF-spk	MFR	NONREACT	reacts in MET assay (D060)	-
+D050	S2	p76 T1 AMP	Phentermine	-	Phentermine	фентермин	-	AMP	GT	>100000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D051	S2	p76 T1 AMP	S(+)-Amphetamine	d-amphetamine	S(+)-Amphetamine	амфетамин	-	AMP	POS_AT	50	DDT5000	OF-spk	MFR	TARGET	-	-
+D052	S2	p76 T1 AMP	S(+)-Methamphetamine	d-methamphetamine	S(+)-Methamphetamine	метамфетамин	-	AMP	GT	>100000	DDT5000	OF-spk	MFR	NONREACT	target of MET assay (D068)	-
+D053	S2	p76 T1 AMP	Tyramine	-	Tyramine	тирамин	-	AMP	POS_AT	5000	DDT5000	OF-spk	MFR	XR	dietary/endogenous amine	-
+D054	S2	p76 T1 MET	Chloroquine sulphate	-	Chloroquine sulphate	хлороквин сулфат	-	MET	POS_AT	1000	DDT5000	OF-spk	MFR	XR	-	-
+D055	S2	p76 T1 MET	Ephedrine	-	Ephedrine	ефедрин	-	MET	POS_AT	50000	DDT5000	OF-spk	MFR	XR	also in T2 (D081); consistent	-
+D056	S2	p76 T1 MET	Fenfluramine	-	Fenfluoramine	фенфлурамин	-	MET	POS_AT	300	DDT5000	OF-spk	MFR	XR	-	spelling: Fenfluramine
+D057	S2	p76 T1 MET	MBDB	-	MBDB	-	-	MET	POS_AT	35	DDT5000	OF-spk	MFR	TCLASS	-	-
+D058	S2	p76 T1 MET	MDA	-	MDA	-	-	MET	POS_AT	10000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D059	S2	p76 T1 MET	MDEA	-	MDEA	-	-	MET	POS_AT	1000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D060	S2	p76 T1 MET	MDMA	ecstasy	MDMA	MDMA (екстази)	-	MET	POS_AT	75	DDT5000	OF-spk	MFR	TCLASS	S5 lists MDMA as outside the roadside panel (T005)	-
+D061	S2	p76 T1 MET	Procaine	-	Procain	прокаин	-	MET	POS_AT	4000	DDT5000	OF-spk	MFR	XR	-	spelling: Procaine
+D062	S2	p76 T1 MET	Propylhexedrine	-	Propylhexedrine	пропилхекседрин	-	MET	POS_AT	12	DDT5000	OF-spk	MFR	XR	value below the 35 ng/mL assay cut-off	verify against printed table
+D063	S2	p76 T1 MET	Pseudoephedrine	-	Pseudoephedrine	псевдоефедрин	-	MET	POS_AT	100000	DDT5000	OF-spk	MFR	XR	-	-
+D064	S2	p76 T1 MET	R-(+)-Methcathinone	-	R-(+)-Methcatinone	меткатинон	-	MET	POS_AT	2000	DDT5000	OF-spk	MFR	TCLASS	-	spelling: Methcathinone
+D065	S2	p76 T1 MET	Ranitidine	-	Ranitidine	ранитидин	-	MET	POS_AT	7000	DDT5000	OF-spk	MFR	XR	-	-
+D066	S2	p76 T1 MET	S-(-)-Methcathinone	-	S-(-)-Methcatinone	меткатинон	-	MET	POS_AT	4500	DDT5000	OF-spk	MFR	TCLASS	-	spelling: Methcathinone
+D067	S2	p76 T1 MET	S(+)-Amphetamine	d-amphetamine	S(+)-Amphetamine	амфетамин	-	MET	POS_AT	100000	DDT5000	OF-spk	MFR	TCLASS	target of AMP assay (D051)	-
+D068	S2	p76 T1 MET	S(+)-Methamphetamine	d-methamphetamine	S(+)-Methamphetamine	метамфетамин	-	MET	POS_AT	35	DDT5000	OF-spk	MFR	TARGET	-	-
+D069	S2	p76 T1 MTD	Diphenhydramine	-	Diphenhydramine	дифенхидрамин	-	MTD	POS_AT	12000	DDT5000	OF-spk	MFR	XR	S1 reports 120000 (F018)	-
+D070	S2	p76 T1 MTD	EDDP	methadone metabolite	EDDP	-	-	MTD	POS_AT	7000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D071	S2	p76 T1 MTD	LAAM	levacetylmethadol	LAAM	-	-	MTD	POS_AT	1000	DDT5000	OF-spk	MFR	TCLASS	-	-
+D072	S2	p76 T1 MTD	Methadone	-	Methadone	метадон	-	MTD	POS_AT	20	DDT5000	OF-spk	MFR	TARGET	-	-
+D073	S2	p76 T1 MTD	Pheniramine	-	Pheniramine	фенирамин	-	MTD	POS_AT	1000	DDT5000	OF-spk	MFR	XR	-	-
+D074	S2	p76 T1 KET	(no related compounds listed)	-	none	-	-	KET	LISTED	-	DDT5000	OF-spk	MFR	INSUFF	source entry under "Ketamin related compounds" is "none"	-
+D075	S2	p76 T2	Paracetamol	acetaminophen	Acetaminophen	парацетамол	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D076	S2	p76 T2	Acetylsalicylic acid	aspirin	Acetylsalicylic acid	ацетилсалицилова киселина	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D077	S2	p76 T2	Ascorbic acid	vitamin C	Ascorbic acid	аскорбинова киселина	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D078	S2	p76 T2	Buprenorphine	-	Buprenorphine	бупренорфин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	omitted in S1	-
+D079	S2	p76 T2	Caffeine	-	Caffeine	кофеин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D080	S2	p76 T2	Cotinine	nicotine metabolite	Cotinine	котинин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	omitted in S1	-
+D081	S2	p76 T2	Ephedrine	-	Ephedrine	ефедрин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	omitted in S1 list; positive at 50000 in MET (D055)	-
+D082	S2	p76 T2	GHB	gamma-hydroxybutyrate	GHB	гама-хидроксибутират	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	omitted in S1	-
+D083	S2	p76 T2	Ibuprofen	-	Ibuprofen	ибупрофен	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	conflicts with P006 and PG30	-
+D084	S2	p76 T2	Imipramine	-	Imipramine	имипрамин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	omitted in S1	-
+D085	S2	p76 T2	Naproxen	-	Naproxen	напроксен	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	conflicts with P007 and PG31	-
+D086	S2	p76 T2	Nicotine	-	Nicotine	никотин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D087	S2	p76 T2	Phenobarbital	-	Phenobarbital	фенобарбитал	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	conflicts with PG23	-
+D088	S2	p76 T2	Phencyclidine	PCP	PCP	фенциклидин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	omitted in S1	-
+D089	S2	p76 T2	Tetracycline	-	Tetracycline	тетрациклин	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	-	-
+D090	S2	p76 T2	Tramadol	-	Tramadol	трамадол	-	all	NEG_BELOW	10000	DDT5000	OF-spk	MFR	NONREACT	conflicts with PG16	-
+D091	S2	p8 7.1	Cola	-	Coke	кола	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	sampled immediately after consumption; brand and n not stated	-
+D092	S2	p8 7.1	Toothpaste	-	toothpaste	паста за зъби	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D093	S2	p8 7.1	Cranberry juice	-	American cranberry juice	сок от червена боровинка	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D094	S2	p8 7.1	Mouthwash	-	aseptic mouthwash	вода за уста	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091; ES text says antiseptic	-
+D095	S2	p8 7.1	Orange juice	-	orange juice	портокалов сок	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D096	S2	p8 7.1	Water	-	water	вода	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D097	S2	p8 7.1	Cough syrup without codeine	-	cough syrup (without codeine)	сироп за кашлица без кодеин	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091; composition not stated	-
+D098	S2	p8 7.1	Coffee	-	coffee	кафе	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D099	S2	p8 7.1	Chewing gum	-	chewing gum	дъвка	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D100	S2	p8 7.1	Chocolate	-	chocolate	шоколад	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D101	S2	p8 7.1	Fruit tea	-	fruit tea	плодов чай	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D102	S2	p8 7.1	Herb tea	-	herb tea	билков чай	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D103	S2	p8 7.1	Cigarettes	-	cigarettes	цигари	-	all	NO_FALSE_RESULT	-	DDT5000	OF	MFR	NONREACT	as D091	-
+D104	S2	p7 sec 6	Structurally similar prescription and over-the-counter medicines (group)	-	(paraphrased; not quoted)	-	-	unspecified	CLAIM	-	DDT5000	OF	MFR	THEOR	manufacturer states such medicines can react with the antibodies; no names beyond T1	-
+D105	S2	p7 sec 6	Non-specific interactions: physiological deviation, state of health, sample contamination (group)	-	(paraphrased; not quoted)	-	-	unspecified	CLAIM	-	DDT5000	OF	MFR	THEOR	manufacturer: FP or FN possible in rare cases; no rate given	-
+P001	S4	body, advice list	Pseudoephedrine	-	псевдоефедрин	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	SECLIT	source advises avoiding before/while driving; S2: MET at 100000	-
+P002	S4	body, advice list	Phenylephrine	-	фенилефрин	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+P003	S4	body, advice list	Codeine	-	кодеин	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	S2: OPI at 25	-
+P004	S4	body, advice list	Dextromethorphan	-	декстрометорфан	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+P005	S4	body, advice list	Lidocaine	-	лидокаин	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+P006	S4	body, advice list	Ibuprofen	-	ибупрофен	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	S2 T2 and S1: not detected below 10000	-
+P007	S4	body, advice list	Naproxen	-	напроксен	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	S2 T2 and S1: not detected below 10000	-
+P008	S4	body, advice list	Mouthwash	-	води за уста	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	S2 7.1: aseptic mouthwash gave no false result	-
+P009	S4	body, advice list	Energy drinks	-	енергийни напитки	-	-	unspecified	ADVICE	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	not tested in S2 7.1	-
+P010	S4	body, causes list	Smoking; nicotine chewing gum	-	тютюнопушене; дъвки с никотин	-	-	unspecified	CLAIM	-	DDT5000	OF	SEC_UNREF	CONTRA	source: may compromise the test; S2: cigarettes and chewing gum gave no false result, nicotine non-reactive below 10000	-
+P011	S4	body, causes list	Food and drink shortly before sampling (group)	-	храна и напитки	-	-	unspecified	CLAIM	-	DDT5000	OF	SEC	THEOR	source: may give a wrong result; 10-min wait; S2 found none among 13 items	-
+P012	S4	body para 2	Cannabis assay performance	THC	канабис	-	-	THC	CLAIM	-	DDT5000	OF->BL	SEC	SECLIT	FP 14.5%, FN 13.4% (cites Gjerde 2018); comparison basis omitted	add "against blood above Norwegian legal limits" (E1)
+P013	S4	body para 2	Amphetamine assay performance	-	амфетамин	-	-	AMP	CLAIM	-	DDT5000	OF->BL	SEC	SECLIT	FP 23.2%, FN 4.9%; as P012	as P012
+P014	S4	body para 2	Methamphetamine assay performance	-	метаамфетамин	-	-	MET	CLAIM	-	DDT5000	OF->BL	SEC	SECLIT	FP 38.4%, FN 6.1%; as P012	spelling: метамфетамин; as P012
+P015	S4	body para 2	Cocaine assay performance	-	кокаин	-	-	COC	CLAIM	-	DDT5000	OF->BL	SEC	SECLIT	FP 87.1%, FN 0%; as P012	as P012
+P016	S4	body para 2	Opiates assay performance	-	опиати	-	-	OPI	CLAIM	-	DDT5000	OF->BL	SEC	SECLIT	FP 65.9%, FN 0%; as P012	as P012
+P017	S4	body para 2	Benzodiazepines assay performance	-	бензодиазепини	-	-	BZO	CLAIM	-	DDT5000	OF->BL	SEC	SECLIT	FP 36.4%, FN 18.8%; as P012	as P012
+P022	S4e	results.jpg	NOT EXTRACTED	-	-	-	-	-	UNREAD	-	DDT5000	OF->BL	SEC	INSUFF	image summarising Gjerde 2018; not supplied in readable form	-
+PG01	S4a	tbl1 r1-11	Pseudoephedrine hydrochloride	-	псевдоефедринов хидрохлорид	-	see s4-product-rows.tsv P101-P111	AMP; MET	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	XR	assay as written "амфетамин; метамфетамин"; S2 lists MET at 100000 only	MET only (S2 p76 T1)
+PG02	S4a	tbl1 r12	Ephedrine hydrochloride	-	ефедринов хидрохлорид	-	P112	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	XR	assay as written "амфетамин"; S2 lists ephedrine under MET (50000), not AMP	MET (S2 p76 T1)
+PG03	S4a	tbl1 r13	Ephedrine hydrochloride; ethylmorphine hydrochloride	-	ефедринов хидрохлорид; етилморфинов хидрохлорид	-	P113	AMP; OPI	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	assay as written "амфетамин и опиати", substances not assigned individually; ethylmorphine is an opiate, absent from S2 T1; product string shows three strengths	-
+PG04	S4a	tbl1 r14-19	Phenylephrine	-	фенилефрин	-	P114-P119	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	assay as written "амфетамин"; absent from S2 T1/T2	-
+PG05	S4a	tbl1 r20	Bupropion	-	бупропион	-	P120	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG06	S4a	tbl1 r21-25	Sertraline	-	сертралин	-	P121-P125	AMP; BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	assay as written "амфетамин, бензодиазепини"; absent from S2 T1/T2	-
+PG07	S4a	tbl1 r26	Mebeverine	-	мебеверин	-	P126	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG08	S4a	tbl1 r27-28	Selegiline	-	селегилин	-	P127-P128	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	two separate rows in source; absent from S2 T1/T2; reviewer note: metabolised to levo-methamphetamine and levo-amphetamine (general pharmacology), so not a simple cross-reaction	-
+PG09	S4a	tbl1 r29	Methylphenidate	-	метилфенидат	-	P129	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2; legal classification to be checked	-
+PG10	S4a	tbl1 r30-33	Aripiprazole	-	арипипразол	-	P130-P133	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2; E-review cites a urine report	-
+PG11	S4a; S4b	tbl1 r34-39; tbl2 r1-8	Bisoprolol	-	бизопролол	-	P134-P139; P201-P208	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	substance and assay cells blank in table-1 rows, stated in table-2 continuation; absent from S2 T1/T2	-
+PG12	S4b	tbl2 r9-21	Metformin	-	метформин	-	P209-P221	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG13	S4b	tbl2 r22-26	Fenofibrate	-	фенофибрат	-	P222-P226	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG14	S4b	tbl2 r27	Atenolol	-	атенолол	-	P227	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG15	S4b	tbl2 r28	Hydroxychloroquine sulfate	-	хидроксихлорохинов сулфат	-	P228	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2; S2 lists chloroquine sulphate under MET (1000), a different compound and assay	-
+PG16	S4b	tbl2 r29-31	Tramadol	-	трамадол	-	P229-P231	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	S2 T2: not detected below 10000 in any assay; S5 treats tramadol as a controlled substance outside the roadside panel	-
+PG17	S4b	tbl2 r32	Amantadine	-	амантадин	-	P232	AMP	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2; E-review cites a urine report	-
+PG18	S4b	tbl2 r33-37	Codeine	-	кодеин	-	P233-P237	OPI	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	assay as written "Опиати (морфин/хероин)"; S2: OPI at 25; target class, not cross-reaction	-
+PG19	S4b	tbl2 r38	Alkaloids from poppy-seed consumption	-	алкалоиди	-	P238	OPI	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	food, not a medicinal product; opiate alkaloids themselves rather than cross-reaction	-
+PG20	S4b; S4c	tbl2 r39-41; tbl3 r1-5	Levofloxacin	-	левофлоксацин	-	P239-P241; P301-P305	OPI	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	cells blank in table-2 rows, stated in table-3 continuation; absent from S2 T1/T2	-
+PG21	S4c	tbl3 r6-13	Lidocaine	-	лидокаин	-	P306-P313	COC	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	assay as written "кокаин"; absent from S2 T1/T2; S2 lists the related anaesthetic procaine (COC 30000, MET 4000)	-
+PG22	S4c	tbl3 r14-15	Hydroxyzine hydrochloride	-	хидроксизинов хидрохлорид	-	P314-P315	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	two separate rows in source; absent from S2 T1/T2	-
+PG23	S4c	tbl3 r16-17	Phenobarbital	-	фенобарбитал	-	P316-P317	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	two separate rows in source; S2 T2: not detected below 10000 in any assay	-
+PG24	S4c	tbl3 r18	Lorazepam	-	лоразепам	-	P318	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	S2: BZO at 200; target class, not cross-reaction	-
+PG25	S4c	tbl3 r19-21	Diazepam	-	диазепам	-	P319-P321	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TARGET	S2: BZO at 15 (assay calibrator)	-
+PG26	S4c	tbl3 r22-27	Clonazepam	-	клоназепам	-	P322-P327	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	S2: BZO at 15; target class	-
+PG27	S4c	tbl3 r28	Bromazepam	-	бромазепам	-	P328	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	S2: BZO at 70; target class	-
+PG28	S4c	tbl3 r29	Alprazolam	-	алпразолам	-	P329	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	S2: BZO at 10; target class	-
+PG29	S4c	tbl3 r30-31	Trazodone	-	тразодон	-	P330-P331	BZO	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG30	S4c; S4d	tbl3 r32-43; tbl4 r1-5	Ibuprofen	-	ибупрофен	-	P332-P343; P401-P405	THC	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	assay as written "Канабис (THC)"; cells blank in table-4 rows, stated in table-3; S2 T2: not detected below 10000	-
+PG31	S4d	tbl4 r6-8	Naproxen	-	напроксен	-	P406-P408	THC	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	CONTRA	S2 T2: not detected below 10000 in any assay	-
+PG32	S4d	tbl4 r9-13	Pantoprazole	-	пантопразол	-	P409-P413	THC	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+PG33	S4d	tbl4 r14-26	Diclofenac	-	диклофенак	-	P414-P426	THC	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2; forms range from capsules to spray, solution, suppository and ampoule	-
+PG34	S4d	tbl4 r27	Cannabinoids (hemp-extract food supplements)	-	канабиноиди	-	P427	THC	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	TCLASS	may be target-class cannabinoids rather than cross-reaction; S2: CBD at 90000, CBN at 350	-
+PG35	S4d	tbl4 r28-32	Dextromethorphan	-	декстрометорфан	-	P428-P432	MTD; OPI	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	assay as written "метадон; опиоиди;" (opioids, not opiates); absent from S2 T1/T2	-
+PG36	S4d	tbl4 r33-34	Diphenhydramine hydrochloride	-	дифенхидраминов хидрохлорид	-	P433-P434	MTD	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	XR	two separate rows in source; agrees with S2 T1 (MTD at 12000)	-
+PG37	S4d	tbl4 r35-41	Verapamil	-	верапамил	-	P435-P441	MTD	POSSIBLE_XR	-	MIXED	UNSPEC	SEC_UNREF	INSUFF	absent from S2 T1/T2	-
+T001	S5	pp30 V.6	Codeine in combination medicinal products	-	комбиниран ЛП, съдържащ кодеин	-	-	OPI	CONFIRMED_LAB	-	DDC3000/DDT5000	BL; UR	STUDY	CASE	cases with substantiated codeine-product use were excluded from the opiate count; number not reported	-
+T002	S5	pp30 V.6	Benzodiazepines (alprazolam, bromazepam, clonazepam, diazepam "etc.")	BZD	алпразолам, бромазепам, клоназепам, диазепам и т.н.	-	-	BZD	CONFIRMED_LAB	-	lab GC-MS/HPLC-DAD	BL	STUDY	TCLASS	2.3% of blood-positive cases (single substance); source: a prescription does not permit driving	-
+T003	S5	pp30 V.6	Methadone	MTD	MTD	-	-	MTD	CONFIRMED_LAB	-	lab HPLC-DAD	BL	STUDY	TARGET	1.8% of blood-positive cases; source: programme patients sign a declaration not to drive	-
+T004	S5	pp30 V.6; Fig 11	Illicit substances, single use	-	THC; AMP или MET; COC; OPI (хероин или морфин)	-	-	THC; AMP; MET; COC; OPI	CONFIRMED_LAB	-	lab GC-MS	BL	STUDY	TARGET	shares of blood-positive cases: 36.7%; 14.9%; 4.9%; 1.5%; combined use 37.2%	-
+T005	S5	pp30-31 V.6	Other controlled substances: MDMA; barbiturates; tramadol; "and others"	-	MDMA, BAR (фенобарбитал, пентобартбитал и др.), TML и др.	-	-	none (per source)	CONFIRMED_LAB	-	lab GC-MS	BL	STUDY	CONTRA	0.7% of positives; source says these are outside the roadside panel, but S2 lists MDMA as reactive in MET at 75; source spelling "пентобартбитал"	spelling: пентобарбитал
+T006	S5	pp34 V.8	Psychoactive medicines not classified as narcotic (classes)	-	антиепилептичните средства; антипсихотиците/невролептиците; антидепресантите; противоалергичните средства; седативните и сънотворните средства	-	-	unspecified	CONFIRMED_LAB	-	lab GC-MS	BL; UR	STUDY	INSUFF	1.8% of all cases; 53.5% of these with concurrent narcotic use; not linked by the source to screening results; no individual substances named	-
+T007	S5	pp36 Tbl 9 r1	THC, used cassette vs laboratory	-	THC (19)	-	-	THC	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	CASE	n=19; confirmed 7 (36.8%); not confirmed 12 (63.2%)	-
+T008	S5	pp36 Tbl 9 r2	AMP/MET, used cassette vs laboratory	-	AMP/MET (27)	-	-	AMP; MET	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	CASE	n=27; confirmed 12 (44.4%); not confirmed 15 (55.6%)	-
+T009	S5	pp36 Tbl 9 r3	COC, used cassette vs laboratory	-	COC (3)	-	-	COC	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	CASE	n=3; confirmed 1 (33.3%); not confirmed 2 (66.7%)	-
+T010	S5	pp36 Tbl 9 r4	OPI, used cassette vs laboratory	-	OPI (16)	-	-	OPI	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	CASE	n=16; confirmed 6 (37.5%); not confirmed 10 (62.5%)	-
+T011	S5	pp36 Tbl 9 r5	BZD, used cassette vs laboratory	-	BZD (0)	-	-	BZD	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	INSUFF	n=0	-
+T012	S5	pp36 Tbl 9 r6	MTD, used cassette vs laboratory	-	MTD (1)	-	-	MTD	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	CASE	n=1; not confirmed 1 (100.0%)	-
+T013	S5	pp36 Tbl 9 r7	Combined use, used cassette vs laboratory	-	Комбинирана употреба (40)	-	-	multiple	CONFIRMED_LAB	-	DDC3000/DDT5000	OF-res	STUDY	CASE	n=40; table: confirmed 11 (27.5%), not confirmed 29 (72.5%); text on same page: "11 броя (29.7%)" and "15 броя (36.6%)"	27.5% (11 of 40) per Table 9; text figures unexplained
+T014	S5	pp32-33 V.7; Fig 12	Roadside screen vs blood, all classes	-	OF = Bl; OF ≈ Bl; OF ≠ Bl	-	-	all	CLAIM	-	DDC3000/DDT5000	OF->BL	STUDY	CASE	full agreement 54.0%; partial 12.7%; none 33.3%; denominator (cases with stated preliminary result) not given as a count	-
+T015	S5	pp33 V.7	Roadside screen vs urine, all classes	-	-	-	-	all	CLAIM	-	DDC3000/DDT5000	OF->UR	STUDY	CASE	full 54.8%; partial 16.5%; none 28.8% (sums to 100.1)	-
+T016	S5	pp37 Tbl 10	Storage time of used cassettes vs confirmation	-	До 30 дни; Между 30 и 60 дни; Повече от 60 дни	-	-	all	CLAIM	-	DDC3000/DDT5000	OF-res	STUDY	CASE	12/25 (48.0%); 10/20 (50.0%); 10/41 (24.4%); 27 undated; range day 5 to day 573; storage temperature unknown	-
+T017	S5	pp12 Tbl 1	Cut-offs, Dräger DrugTest 5000	-	DDT 5000	-	-	AMP; MET; THC; COC; OPI; BZD; MTD	CLAIM	50; 35; 5/10/25; 20; 20; 15; 20	DDT5000	OF	SEC	SECLIT	agrees with S2 T1 targets	-
+T018	S5	pp12 Tbl 1	Cut-offs, Dräger DrugCheck 3000	-	DDC 3000	-	-	AMP; MET; THC; COC; OPI; BZD	CLAIM	35; 35; 15/25; 20; 20; 15	DDC3000	OF	SEC	SECLIT	no MTD assay; not cross-checked (instructions not supplied)	-
+T019	S5	pp12 Tbl 1	Cut-offs, Dräger DrugCheck 1200	-	DDC 1200	-	-	AMP; MET; THC; COC; OPI	CLAIM	75; 75; 45; 36; 30	DDC1200	OF	SEC	SECLIT	other characteristics "n.d." in source	-
+T020	S5	pp28 V.5	Blood-negative cases with substances found only in urine	-	THC; COC; AMP/MET	-	-	THC; COC; AMP; MET	CONFIRMED_LAB	-	lab GC-MS	UR	STUDY	CASE	20.9% of blood-negative cases with both samples; THC 31.0%, COC 29.2%, AMP/MET 9.8%, multiple 19.3%	-
+T021	S5	pp35 V.9	Urine-only cases (blood refused)	-	-	-	-	all	CONFIRMED_LAB	-	lab GC-MS	UR	STUDY	CASE	1.4% of all cases; 81.1% positive for at least one substance; 40.5% multiple	-
+O001	S6	p1 para "На първо място"	Analgesics (class)	-	обезболяващи	-	-	unspecified	REPORTED_FP	-	DDT5000	OF	INST	ANECD	based on citizens' complaints; no count, substance or analytical data	-
+O002	S6	p1 para "На първо място"	Cough medicines (class)	-	медикаменти за кашлица	-	-	unspecified	REPORTED_FP	-	DDT5000	OF	INST	ANECD	as O001	-
+O003	S6	p1 para "На първо място"	Other legal, commonly prescribed medicines (unspecified)	-	и други	-	-	unspecified	REPORTED_FP	-	DDT5000	OF	INST	ANECD	as O001; letter notes no official list exists	-
+C001	S7	item 26	Pseudoephedrine-containing products	-	псевдоефедрин	-	Тайлол Хот; Терафлу; Колдрекс	unspecified	REPORTED_FP	-	DDT5000	OF	SUBM	ANECD	heading "Грип и настинка"; basis stated as members' medical expertise; S2: MET at 100000	S4a r15-16 list Терафлу Макс Грип and Колдрекс under phenylephrine; verify composition
+C002	S7	item 26	Codeine-containing analgesics	-	кодеин	-	Солпадеин; Кафетин; Паракофдал	unspecified	REPORTED_FP	-	DDT5000	OF	SUBM	TCLASS	heading "Болкоуспокояващи"; S2: OPI at 25	"Кафетин" is ambiguous: S4 lists four variants; codeine row is Кафетин Форте (S4b r37)
+C003	S7	item 26	Benzodiazepines	-	Бензодиазепини	-	Ксанакс; Диазепам; Лексотанил	unspecified	REPORTED_FP	-	DDT5000	OF	SUBM	TCLASS	heading "Психотропни"	"Лексотанил" -> Лексотан (S1 p1 r6; S4c r28)
+C004	S7	item 26	Nasal sprays	-	Спрейове за нос	-	Олинт; Африн	unspecified	REPORTED_FP	-	DDT5000	OF	SUBM	INSUFF	heading "Локални средства"; active ingredients not stated; reviewer note: usually xylometazoline / oxymetazoline, to be verified; neither in S2 T1/T2	-
+C005	S7	item 30 parts I-II	Methadone hydrochloride (maintenance therapy)	-	Метадон Хидрохлорид	-	-	MTD	REPORTED_FP	-	DDT5000	OF; BL	SUBM	CASE	submitter cites two court decisions awarding compensation to a methadone patient; decisions not supplied or verified; analytically a target substance	-
+C006	S7	item 30 part II	Benzodiazepines (long-term therapy)	-	бензодиазепини	-	-	BZD	CLAIM	-	UNSPEC	UNSPEC	SUBM	TCLASS	mentioned as lawful therapy treated as an offence; no data	-
+C007	S7	item 9	Allergy medicines (unspecified)	-	лекарствата за които	-	-	unspecified	CLAIM	-	DDT5000	OF	SUBM	ANECD	submitter believes they "potentially" fall in reacting groups; anonymous submission, not examined by the ministries	-
+C008	S7	items 16-22, 24, 27	Lawful medicines, food supplements, other substances (group)	-	законни лекарства, хранителни добавки или други вещества	-	-	unspecified	CLAIM	-	DDT5000	OF	SUBM	ANECD	identical text in nine submissions; no substances named	-
+C009	S7	items 2-4, 6, 12, 15, 23, 25 P.S.	Medicines, food products, medical conditions, other interfering substances (group)	-	лекарства, хранителни продукти, медицински състояния или други интерфериращи вещества	-	-	unspecified	CLAIM	-	DDT5000	OF	SUBM	THEOR	identical text in eight submissions; requests an official list	-
+C010	S7	items 3, 5	Unspecified medicines taken by the submitter	-	Лекарства, които биха могли да дадат фалшиво положителен резултат	-	-	unspecified	CLAIM	-	DDT5000	OF	SUBM	ANECD	no substances named	-
+C011	S7	items 1, 2 (annex summary)	Residual cassette contents	-	буфери, соли, реактиви, антитела; детергенти, соли и протеинови конюгати	-	-	all	CLAIM	-	DDT5000	OF-res	SUBM	THEOR	claimed interference with mass-spectrometric confirmation (ion suppression, unknown volume, adsorption, degradation); annex not supplied	-
+C012	S7	item 26	Share of roadside positives not confirmed	-	над 50%	-	-	all	CLAIM	-	DDT5000	OF->BL	SUBM	CONTRA	attributed to data from a health minister's term; source not supplied; S5 reports 33.3% on a different basis	-
+C013	S7	ministries' reasons, items 1, 16, 26	Cross-reactions including medicinal products	-	кръстосани реакции при наличието им (напр. с лекарствени продукти)	-	-	all	CLAIM	-	lab GC-MS/LC-MS	BL; OF-res	INST	THEOR	ministries state the confirmatory method identifies components and accounts for cross-reactions; no validation data cited	-
+C014	S7	ministries' reasons, item 30	Medicines incl. methadone therapy, foods for medical purposes, food supplements "or other"	-	лекарствени продукти, в т.ч. метадонова терапия, храни за медицински цели, хранителни добавки или друго	-	-	unspecified	CLAIM	-	UNSPEC	UNSPEC	INST	INSUFF	to be recorded in the medical examination protocol as possibly affecting driving ability; not a screening-interference statement	-
