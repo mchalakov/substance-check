@@ -16,3 +16,8 @@
 - Joint ministries, consultation report for amendments to Ordinance No. 1 (consultation 7 May–8 June 2026), supplied by contributor. Consultation submissions and official responses are not enacted law. No personal details reproduced.
 
 Channel codes: AMP amphetamine; MET methamphetamine; OPI opiates; BZO benzodiazepines; THC cannabinoids; COC cocaine; MTD methadone. Positive target detection, cross-reactivity, contamination and disagreement between different sample matrices are distinct phenomena.
+
+## Additional primary references
+
+- DRAEGER-STK-07: [Dräger DrugTest 5000 STK IFU, document 9033270, edition 07 (2022)](https://static.framar.bg/filestore/9033270_07_2022_me.pdf), English pp. 6–8, sections 2.5–8, tables T1/T2 p.76. The analyzer manual is a distinct document. Framar reports appear derived from these tables; numerical and classification discrepancies are tracked in audit.md pending full row verification.
+- NHTSA-2021: [Evaluation of On-Site Oral Fluid Drug Screening Technology](https://rosap.ntl.bts.gov/view/dot/54911/dot_54911_DS1.pdf), DOT HS 812 854, April 2021, pp.29–31, Table 23. Controlled evaluation, not a population survey. See independent-studies.md.
