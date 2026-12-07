@@ -29,3 +29,15 @@ These are manual evaluation scenarios, not executed automated tests.
 | Procaine | Manufacturer lists two assay groups; distinguish them from secondary source omissions. |
 | Multiple source records for one observation | Do not count duplicates as independent corroboration. |
 | Ambiguous brand spelling | Preserve source spelling and lookup aliases separately; verify current formulation. |
+
+## Database-first routing scenarios (manual, not executed)
+
+| Input | Expected research scope |
+|---|---|
+| Known ingredient, e.g. ibuprofen | Start with bundled manufacturer and secondary records; summarize both scopes and cite the stored original links. Additional verification if material facts remain uncertain. |
+| Brand found in historical product rows | Use aliases and ingredient mapping as a lead. Verify current formulation if it affects the answer; never treat historical product listings as current labels. |
+| Common food with indexed evidence | Retrieve existing observations and limitations; no automatic broad literature search. |
+| Unknown ingredient or product | Targeted identification and evidence search; state gaps if unresolved. |
+| Request for latest findings or current law | Check authoritative current sources. |
+| User asks for full research | Expand the review proportionately, preserving source and matrix distinctions. |
+| Snapshot unavailable | Retrieve the relevant source or state the access limitation; do not invent records. |
