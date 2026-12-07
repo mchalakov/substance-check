@@ -28,13 +28,17 @@ Default to 100–150 words or fewer: label, one or two sentence conclusion, up t
 
 For example, the unresolved Red Bull signal may warrant CAUTION if supported by the reviewed evidence, while clearly stating that direct application of a drink to another assay does not establish interference after consumption with DrugTest 5000. Do not assign a status merely because an example uses it; assess the evidence for the actual product and assay.
 
+## Independent evidence extraction
+
+The [independent extraction guide](references/independent-extraction-guide.md) describes the source mapping and review status for [independent-extraction.tsv](references/independent-extraction.tsv) and [independent-product-rows.tsv](references/independent-product-rows.tsv). Consult these alongside the original index for substance and brand lookups. The Dräger 2022 kit observations are text-verified against T1/T2 and sections 6 and 7.1, with visual verification pending. Other reviewer classifications, proposed corrections and secondary claims require their stated source checks. Overlapping records are not independent corroboration. Prefer the actual manufacturer's document for claims about its own assay, and distinguish source spelling from current verified product composition. Preserve the concise default response and optional procedure guidance.
+
 ## Reference versions
 
 The public repository is https://github.com/mchalakov/substance-check. When network access and user authorization permit, the current evidence snapshot may be consulted and its revision or access date reported. Local snapshots may be older. Changes to installed instructions use the host's normal update mechanism; this skill does not execute remote code or modify itself.
 
 ## Scope
 
-Historical assay concentrations in the source dataset are research metadata, not dosage guidance or individualized detection predictions. No fixed waiting interval guarantees a particular test result. The evidence base is a secondary-source index and has not been independently expert-reviewed.
+Historical assay concentrations in the source dataset are research metadata, not dosage guidance or individualized detection predictions. No fixed waiting interval guarantees a particular test result. The evidence base includes manufacturer, secondary, institutional and study observations, plus attributed reviewer data. It has not been independently expert-reviewed.
 
 ## Optional procedure and comparative context
 
