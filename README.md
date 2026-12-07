@@ -40,15 +40,16 @@ To share with an AI assistant:
 
 > Review and install the Substance Check Agent Skill from https://github.com/mchalakov/substance-check/tree/main/skills/substance-check using your supported skill installation process, with my approval where required. If installation is unavailable, use the skill and its relevant references in this conversation and tell me that it has not been installed.
 
-Direct source: [SKILL.md](skills/substance-check/SKILL.md) · [Raw SKILL.md](https://raw.githubusercontent.com/mchalakov/substance-check/main/skills/substance-check/SKILL.md).
+Direct source: [SKILL.md (bootstrap)](skills/substance-check/SKILL.md) · [GUIDELINES.md (research and formatting)](skills/substance-check/GUIDELINES.md).
 
-An uploaded skill remains an installed snapshot. Starting with the online-first bootstrap release, the skill checks the public GitHub main revision on first use in a conversation when the host permits web access. It can consult updated project guidance and relevant reference files pinned to that revision without reinstalling. The bundle records its source commit for comparison and remains available as an offline fallback. This does not overwrite the installed skill or guarantee live updates on every host. Older installations must be replaced once to obtain the bootstrap. No dedicated server, MCP connection, or API key is required by the skill itself; installation and web access depend on the host.
+An uploaded skill remains an installed snapshot. The stable `SKILL.md` bootstrap explicitly uses ordinary public WebFetch in Claude (or the equivalent public URL fetch on other hosts) to check the main revision on first use in a conversation. No GitHub connector, login, MCP server or API key is required. If the revision changed, it consults `GUIDELINES.md` and the relevant references pinned to the same commit; otherwise it uses the bundled snapshot. The complete bundled guidelines and evidence remain available offline. The answer reports LIVE, CURRENT SNAPSHOT, or OFFLINE SNAPSHOT with its revision. This refreshes reference material, not installed files, and depends on host web access and retrieval completeness. Replace older installations once to obtain the split bootstrap.
 
 Examples: "Check Viruxan Forte" or "Is there any evidence or reported concern involving Red Bull, soy sauce or poppy seeds?"
 
 ## Sources and data
 
-- [Skill instructions](skills/substance-check/SKILL.md)
+- [Stable bootstrap](skills/substance-check/SKILL.md)
+- [Research and response guidelines](skills/substance-check/GUIDELINES.md)
 - [Structured evidence](skills/substance-check/references/substance-index.tsv)
 - [Source registry](skills/substance-check/references/sources.md)
 - [Signal register](skills/substance-check/references/signal-register.md)

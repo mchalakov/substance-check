@@ -37,6 +37,10 @@ jobs:
           root = Path("skills/substance-check")
           manifest = root / "SKILL.md"
           assert manifest.is_file(), "Missing SKILL.md"
+          guidelines = root / "GUIDELINES.md"
+          assert guidelines.is_file(), "Missing GUIDELINES.md"
+          assert "<!-- END SUBSTANCE CHECK GUIDELINES -->" in guidelines.read_text(encoding="utf-8")
+          assert "WebFetch" in manifest.read_text(encoding="utf-8")
           frontmatter = manifest.read_text(encoding="utf-8").split("---", 2)
           assert len(frontmatter) == 3 and not frontmatter[0].strip()
           assert re.search(r"^name:\s*substance-check\s*$", frontmatter[1], re.M)
@@ -50,7 +54,7 @@ jobs:
           files = sorted(p for p in root.rglob("*") if p.is_file())
           assert not any(p.is_symlink() for p in root.rglob("*"))
           # The current skill contains only its instructions and public text data.
-          assert all(p == manifest or (
+          assert all(p in {manifest, guidelines} or (
               p.relative_to(root).parts[0] == "references"
               and p.suffix in {".md", ".tsv"}
           ) for p in files), "Review unexpected package contents"
@@ -72,6 +76,7 @@ jobs:
                   p.relative_to(root.parent).as_posix() for p in files
               }
               assert z.read("substance-check/SKILL.md") == manifest.read_bytes()
+              assert z.read("substance-check/GUIDELINES.md") == guidelines.read_bytes()
           shutil.copyfile(bundle, out / "substance-check.zip")
           names = ["substance-check.skill", "substance-check.zip"]
           (out / "SHA256SUMS.txt").write_text(
